@@ -13,9 +13,9 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 
 ### 📊 Real-Time Operations Telemetry
-- **Total Production Incidents Documented**: `202`
+- **Total Production Incidents Documented**: `203`
 - **Active Incident Resolvers**: Automated Production Radar + Lead SRE Engineer
-- **Breakdown by Platform**: **n8n**: 112 | **Automation Engine**: 37 | **Make.com**: 33 | **Activepieces**: 10 | **Bubble.io**: 5 | **Meta / Webhooks**: 3 | **Baserow**: 2
+- **Breakdown by Platform**: **n8n**: 112 | **Automation Engine**: 37 | **Make.com**: 33 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3
 - **Average Diagnosis & Root-Cause Pinpoint**: `< 15 Minutes`
 
 ---
@@ -24,6 +24,7 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 | Ecosystem | Incident Summary | Root Cause Snapshot | Severity | Resolution Guide |
 |:----------|:-----------------|:--------------------|:--------:|:----------------:|
+| **Baserow** | [Get row works in node test but fails in full test run ("No rows found")](cases/get-row-works-in-node-test-but-fails-in-full-test-run-no-rows-fou.html) | When a node test succeeds but a full test run fails with "No rows found", the dynamic token is almost always evaluating to `null`, `undefined`, or an empty string at runtime. No... | 🔴 `CRITICAL` | [**View Solution →**](cases/get-row-works-in-node-test-but-fails-in-full-test-run-no-rows-fou.html) |
 | **Make.com** | [Scenario no longer works in Shopify](cases/scenario-no-longer-works-in-shopify.html) | Shopify is blocking the mutation because the access token used by your Make connection lacks the necessary permissions. Head into your Shopify admin under Settings > Apps and sa... | 🟡 `MEDIUM` | [**View Solution →**](cases/scenario-no-longer-works-in-shopify.html) |
 | **n8n** | [45. How do you handle API rate limits without the whole workflow failing?](cases/45-how-do-you-handle-api-rate-limits-without-the-whole-workflow-f.html) | Putting a Wait node inside an item-by-item loop forces n8n to write execution state to the database on every single iteration, which is why it crawls. The cleanest pattern is di... | 🟡 `MEDIUM` | [**View Solution →**](cases/45-how-do-you-handle-api-rate-limits-without-the-whole-workflow-f.html) |
 | **n8n** | [u/Ok_Fan2081 a répondu à ta publication dans r/n8n](cases/u-ok-fan2081-a-r-pondu-ta-publication-dans-r-n8n.html) | L'utilisateur u/Ok_Fan2081 réagit au post sur les pannes silencieuses en confirmant que le cas HTTP 200 avec payload d'erreur (GraphQL, API legacy avec `ok: false` ou tableau `e... | 🟠 `HIGH` | [**View Solution →**](cases/u-ok-fan2081-a-r-pondu-ta-publication-dans-r-n8n.html) |
