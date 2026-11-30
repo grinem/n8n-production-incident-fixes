@@ -19,7 +19,7 @@ slug: "gemini-node-keeps-failing-with-503-possible-rate-limit-or-api-out"
 ## Incident Metadata
 - **Platform / Ecosystem**: `n8n`
 - **Incident Severity**: `CRITICAL`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-11-30T19:01:02.934539`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
