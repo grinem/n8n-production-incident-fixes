@@ -13,7 +13,8 @@
 - Sitemap: https://hooktriage.com/sitemap.xml
 - Maintainer GitHub Profile: https://github.com/grinem
 
-## Documented Production Incidents (207)
+## Documented Production Incidents (208)
+- [Make.com] Phone number Help: https://hooktriage.com/cases/phone-number-help.html - Root Cause: In Make, the second parameter of `replace()` is evaluated as a regular expression, and text inputs do not use quotation marks. If you entered `"."`, Make searches for literal qu...
 - [Zapier] Zap Glitching: https://hooktriage.com/cases/zap-glitching.html - Root Cause: A Delay step won't refresh data that was already captured by your trigger. When Zapier detects a new Notion item, it takes an immediate snapshot of the row at that exact second,...
 - [n8n] Gemini node keeps failing with 503 / "possible rate limit or API outage": how do you handle this in production? (beginner): https://hooktriage.com/cases/gemini-node-keeps-failing-with-503-possible-rate-limit-or-api-out.html - Root Cause: Google's Gemini API returns a 503 status code when inference nodes experience transient load spikes or backend capacity shedding rather than a strict account ban. In n8n, defaul...
 - [n8n] How do you send extraction results to a human when the model gives no confidence score?: https://hooktriage.com/cases/how-do-you-send-extraction-results-to-a-human-when-the-model-give.html - Root Cause: In production, relying solely on confidence scores will burn you because LLMs frequently hallucinate high confidence on wrong numbers.

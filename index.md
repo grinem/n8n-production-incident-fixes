@@ -13,9 +13,9 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 
 ### 📊 Real-Time Operations Telemetry
-- **Total Production Incidents Documented**: `207`
+- **Total Production Incidents Documented**: `208`
 - **Active Incident Resolvers**: Automated Production Radar + Lead SRE Engineer
-- **Breakdown by Platform**: **n8n**: 115 | **Automation Engine**: 37 | **Make.com**: 33 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3 | **Zapier**: 1
+- **Breakdown by Platform**: **n8n**: 115 | **Automation Engine**: 37 | **Make.com**: 34 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3 | **Zapier**: 1
 - **Average Diagnosis & Root-Cause Pinpoint**: `< 15 Minutes`
 
 ---
@@ -24,6 +24,7 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 | Ecosystem | Incident Summary | Root Cause Snapshot | Severity | Resolution Guide |
 |:----------|:-----------------|:--------------------|:--------:|:----------------:|
+| **Make.com** | [Phone number Help](cases/phone-number-help.html) | In Make, the second parameter of `replace()` is evaluated as a regular expression, and text inputs do not use quotation marks. If you entered `"."`, Make searches for literal qu... | 🟡 `MEDIUM` | [**View Solution →**](cases/phone-number-help.html) |
 | **Zapier** | [Zap Glitching](cases/zap-glitching.html) | A Delay step won't refresh data that was already captured by your trigger. When Zapier detects a new Notion item, it takes an immediate snapshot of the row at that exact second,... | 🟡 `MEDIUM` | [**View Solution →**](cases/zap-glitching.html) |
 | **n8n** | [Gemini node keeps failing with 503 / "possible rate limit or API outage": how do you handle this in production? (beginner)](cases/gemini-node-keeps-failing-with-503-possible-rate-limit-or-api-out.html) | Google's Gemini API returns a 503 status code when inference nodes experience transient load spikes or backend capacity shedding rather than a strict account ban. In n8n, defaul... | 🔴 `CRITICAL` | [**View Solution →**](cases/gemini-node-keeps-failing-with-503-possible-rate-limit-or-api-out.html) |
 | **n8n** | [How do you send extraction results to a human when the model gives no confidence score?](cases/how-do-you-send-extraction-results-to-a-human-when-the-model-give.html) | In production, relying solely on confidence scores will burn you because LLMs frequently hallucinate high confidence on wrong numbers. | 🔴 `CRITICAL` | [**View Solution →**](cases/how-do-you-send-extraction-results-to-a-human-when-the-model-give.html) |
