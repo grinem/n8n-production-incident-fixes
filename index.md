@@ -13,9 +13,9 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 
 ### 📊 Real-Time Operations Telemetry
-- **Total Production Incidents Documented**: `203`
+- **Total Production Incidents Documented**: `204`
 - **Active Incident Resolvers**: Automated Production Radar + Lead SRE Engineer
-- **Breakdown by Platform**: **n8n**: 112 | **Automation Engine**: 37 | **Make.com**: 33 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3
+- **Breakdown by Platform**: **n8n**: 113 | **Automation Engine**: 37 | **Make.com**: 33 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3
 - **Average Diagnosis & Root-Cause Pinpoint**: `< 15 Minutes`
 
 ---
@@ -24,6 +24,7 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 | Ecosystem | Incident Summary | Root Cause Snapshot | Severity | Resolution Guide |
 |:----------|:-----------------|:--------------------|:--------:|:----------------:|
+| **n8n** | [Google OAuth Personal Mode with n8n Cloud — Is the hosted callback supported?](cases/google-oauth-personal-mode-with-n8n-cloud-is-the-hosted-callback.html) | Check your OAuth consent screen publishing status in Google Cloud Console: if it is currently set to "Testing", Google intentionally revokes refresh tokens after 7 days regardle... | 🟡 `MEDIUM` | [**View Solution →**](cases/google-oauth-personal-mode-with-n8n-cloud-is-the-hosted-callback.html) |
 | **Baserow** | [Get row works in node test but fails in full test run ("No rows found")](cases/get-row-works-in-node-test-but-fails-in-full-test-run-no-rows-fou.html) | When a node test succeeds but a full test run fails with "No rows found", the dynamic token is almost always evaluating to `null`, `undefined`, or an empty string at runtime. No... | 🔴 `CRITICAL` | [**View Solution →**](cases/get-row-works-in-node-test-but-fails-in-full-test-run-no-rows-fou.html) |
 | **Make.com** | [Scenario no longer works in Shopify](cases/scenario-no-longer-works-in-shopify.html) | Shopify is blocking the mutation because the access token used by your Make connection lacks the necessary permissions. Head into your Shopify admin under Settings > Apps and sa... | 🟡 `MEDIUM` | [**View Solution →**](cases/scenario-no-longer-works-in-shopify.html) |
 | **n8n** | [45. How do you handle API rate limits without the whole workflow failing?](cases/45-how-do-you-handle-api-rate-limits-without-the-whole-workflow-f.html) | Putting a Wait node inside an item-by-item loop forces n8n to write execution state to the database on every single iteration, which is why it crawls. The cleanest pattern is di... | 🟡 `MEDIUM` | [**View Solution →**](cases/45-how-do-you-handle-api-rate-limits-without-the-whole-workflow-f.html) |
