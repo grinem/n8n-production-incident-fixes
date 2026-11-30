@@ -13,9 +13,9 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 
 ### 📊 Real-Time Operations Telemetry
-- **Total Production Incidents Documented**: `205`
+- **Total Production Incidents Documented**: `206`
 - **Active Incident Resolvers**: Automated Production Radar + Lead SRE Engineer
-- **Breakdown by Platform**: **n8n**: 114 | **Automation Engine**: 37 | **Make.com**: 33 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3
+- **Breakdown by Platform**: **n8n**: 115 | **Automation Engine**: 37 | **Make.com**: 33 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3
 - **Average Diagnosis & Root-Cause Pinpoint**: `< 15 Minutes`
 
 ---
@@ -24,6 +24,7 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 | Ecosystem | Incident Summary | Root Cause Snapshot | Severity | Resolution Guide |
 |:----------|:-----------------|:--------------------|:--------:|:----------------:|
+| **n8n** | [Gemini node keeps failing with 503 / "possible rate limit or API outage": how do you handle this in production? (beginner)](cases/gemini-node-keeps-failing-with-503-possible-rate-limit-or-api-out.html) | Google's Gemini API returns a 503 status code when inference nodes experience transient load spikes or backend capacity shedding rather than a strict account ban. In n8n, defaul... | 🔴 `CRITICAL` | [**View Solution →**](cases/gemini-node-keeps-failing-with-503-possible-rate-limit-or-api-out.html) |
 | **n8n** | [How do you send extraction results to a human when the model gives no confidence score?](cases/how-do-you-send-extraction-results-to-a-human-when-the-model-give.html) | In production, relying solely on confidence scores will burn you because LLMs frequently hallucinate high confidence on wrong numbers. | 🔴 `CRITICAL` | [**View Solution →**](cases/how-do-you-send-extraction-results-to-a-human-when-the-model-give.html) |
 | **n8n** | [Google OAuth Personal Mode with n8n Cloud — Is the hosted callback supported?](cases/google-oauth-personal-mode-with-n8n-cloud-is-the-hosted-callback.html) | Check your OAuth consent screen publishing status in Google Cloud Console: if it is currently set to "Testing", Google intentionally revokes refresh tokens after 7 days regardle... | 🟡 `MEDIUM` | [**View Solution →**](cases/google-oauth-personal-mode-with-n8n-cloud-is-the-hosted-callback.html) |
 | **Baserow** | [Get row works in node test but fails in full test run ("No rows found")](cases/get-row-works-in-node-test-but-fails-in-full-test-run-no-rows-fou.html) | When a node test succeeds but a full test run fails with "No rows found", the dynamic token is almost always evaluating to `null`, `undefined`, or an empty string at runtime. No... | 🔴 `CRITICAL` | [**View Solution →**](cases/get-row-works-in-node-test-but-fails-in-full-test-run-no-rows-fou.html) |
