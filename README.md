@@ -1,7 +1,7 @@
 # 🛠️ n8n & Low-Code Production Incident Fixes (Live Knowledge Base)
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Showcase-brightgreen?style=flat-square&logo=github)](https://grinem.github.io/n8n-production-incident-fixes/)
-[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-204%20Verified-blue?style=flat-square)](cases/)
+[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-205%20Verified-blue?style=flat-square)](cases/)
 [![Emergency SLA](https://img.shields.io/badge/Incident%20SLA-%3C%206%20Hours-orange?style=flat-square)](https://hooktriage.com/#triage)
 [![Async Triage](https://img.shields.io/badge/Async%20Triage-Zero%20Calls-success?style=flat-square)](https://hooktriage.com/#triage)
 
@@ -38,10 +38,11 @@ All incident post-mortems in this repository are autonomously generated and sync
 
 ---
 
-## 📚 Documented Production Incidents (204)
+## 📚 Documented Production Incidents (205)
 
 | Ecosystem | Incident Case Study | Root Cause Snapshot | Severity | Solution Link |
 |:----------|:--------------------|:--------------------|:--------:|:-------------:|
+| **n8n** | [How do you send extraction results to a human when the model gives no confidence score?](cases/how-do-you-send-extraction-results-to-a-human-when-the-model-give.md) | In production, relying solely on confidence scores will burn you because LLMs frequently hallucinate high confidence on wrong numbers. | 🔴 `CRITICAL` | [**Solution**](cases/how-do-you-send-extraction-results-to-a-human-when-the-model-give.md) |
 | **n8n** | [Google OAuth Personal Mode with n8n Cloud — Is the hosted callback supported?](cases/google-oauth-personal-mode-with-n8n-cloud-is-the-hosted-callback.md) | Check your OAuth consent screen publishing status in Google Cloud Console: if it is currently set to "Testing", Google intentionally revokes refresh tokens after 7 days regardle... | 🟡 `MEDIUM` | [**Solution**](cases/google-oauth-personal-mode-with-n8n-cloud-is-the-hosted-callback.md) |
 | **Baserow** | [Get row works in node test but fails in full test run ("No rows found")](cases/get-row-works-in-node-test-but-fails-in-full-test-run-no-rows-fou.md) | When a node test succeeds but a full test run fails with "No rows found", the dynamic token is almost always evaluating to `null`, `undefined`, or an empty string at runtime. No... | 🔴 `CRITICAL` | [**Solution**](cases/get-row-works-in-node-test-but-fails-in-full-test-run-no-rows-fou.md) |
 | **Make.com** | [Scenario no longer works in Shopify](cases/scenario-no-longer-works-in-shopify.md) | Shopify is blocking the mutation because the access token used by your Make connection lacks the necessary permissions. Head into your Shopify admin under Settings > Apps and sa... | 🟡 `MEDIUM` | [**Solution**](cases/scenario-no-longer-works-in-shopify.md) |

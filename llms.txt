@@ -13,7 +13,8 @@
 - Sitemap: https://hooktriage.com/sitemap.xml
 - Maintainer GitHub Profile: https://github.com/grinem
 
-## Documented Production Incidents (204)
+## Documented Production Incidents (205)
+- [n8n] How do you send extraction results to a human when the model gives no confidence score?: https://hooktriage.com/cases/how-do-you-send-extraction-results-to-a-human-when-the-model-give.html - Root Cause: In production, relying solely on confidence scores will burn you because LLMs frequently hallucinate high confidence on wrong numbers.
 - [n8n] Google OAuth Personal Mode with n8n Cloud — Is the hosted callback supported?: https://hooktriage.com/cases/google-oauth-personal-mode-with-n8n-cloud-is-the-hosted-callback.html - Root Cause: Check your OAuth consent screen publishing status in Google Cloud Console: if it is currently set to "Testing", Google intentionally revokes refresh tokens after 7 days regardle...
 - [Baserow] Get row works in node test but fails in full test run ("No rows found"): https://hooktriage.com/cases/get-row-works-in-node-test-but-fails-in-full-test-run-no-rows-fou.html - Root Cause: When a node test succeeds but a full test run fails with "No rows found", the dynamic token is almost always evaluating to `null`, `undefined`, or an empty string at runtime. No...
 - [Make.com] Scenario no longer works in Shopify: https://hooktriage.com/cases/scenario-no-longer-works-in-shopify.html - Root Cause: Shopify is blocking the mutation because the access token used by your Make connection lacks the necessary permissions. Head into your Shopify admin under Settings > Apps and sa...
