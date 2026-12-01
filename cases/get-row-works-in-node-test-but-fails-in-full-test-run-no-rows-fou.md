@@ -19,7 +19,7 @@ slug: "get-row-works-in-node-test-but-fails-in-full-test-run-no-rows-fou"
 ## Incident Metadata
 - **Platform / Ecosystem**: `Baserow`
 - **Incident Severity**: `CRITICAL`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-11-29T10:20:53.123866`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
