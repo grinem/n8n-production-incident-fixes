@@ -19,7 +19,7 @@ slug: "google-oauth-personal-mode-with-n8n-cloud-is-the-hosted-callback"
 ## Incident Metadata
 - **Platform / Ecosystem**: `n8n`
 - **Incident Severity**: `MEDIUM`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-11-30T03:00:58.254973`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
