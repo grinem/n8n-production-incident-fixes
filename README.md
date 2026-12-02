@@ -1,7 +1,7 @@
 # 🛠️ n8n & Low-Code Production Incident Fixes (Live Knowledge Base)
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Showcase-brightgreen?style=flat-square&logo=github)](https://grinem.github.io/n8n-production-incident-fixes/)
-[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-209%20Verified-blue?style=flat-square)](cases/)
+[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-210%20Verified-blue?style=flat-square)](cases/)
 [![Emergency SLA](https://img.shields.io/badge/Incident%20SLA-%3C%206%20Hours-orange?style=flat-square)](https://hooktriage.com/#triage)
 [![Async Triage](https://img.shields.io/badge/Async%20Triage-Zero%20Calls-success?style=flat-square)](https://hooktriage.com/#triage)
 
@@ -38,10 +38,11 @@ All incident post-mortems in this repository are autonomously generated and sync
 
 ---
 
-## 📚 Documented Production Incidents (209)
+## 📚 Documented Production Incidents (210)
 
 | Ecosystem | Incident Case Study | Root Cause Snapshot | Severity | Solution Link |
 |:----------|:--------------------|:--------------------|:--------:|:-------------:|
+| **n8n** | [My n8n AI agent forgets everything between runs. How are you persisting state?](cases/my-n8n-ai-agent-forgets-everything-between-runs-how-are-you-persi.md) | The failure mode comes from mixing deterministic transactional state with cognitive memory. Dumping a growing table of raw history into context causes attention drift and halluc... | 🟡 `MEDIUM` | [**Solution**](cases/my-n8n-ai-agent-forgets-everything-between-runs-how-are-you-persi.md) |
 | **n8n** | [N8n 3.4.1 standalone Agents: Microsoft Foundry models fail with function tools and reasoning_effort](cases/n8n-3-4-1-standalone-agents-microsoft-foundry-models-fail-with-fu.md) | The standalone Agent Builder in n8n does not yet expose model-level parameter overrides or support the `/v1/responses` endpoint. Under the hood, standalone agents build requests... | 🟡 `MEDIUM` | [**Solution**](cases/n8n-3-4-1-standalone-agents-microsoft-foundry-models-fail-with-fu.md) |
 | **Make.com** | [Phone number Help](cases/phone-number-help.md) | In Make, the second parameter of `replace()` is evaluated as a regular expression, and text inputs do not use quotation marks. If you entered `"."`, Make searches for literal qu... | 🟡 `MEDIUM` | [**Solution**](cases/phone-number-help.md) |
 | **Zapier** | [Zap Glitching](cases/zap-glitching.md) | A Delay step won't refresh data that was already captured by your trigger. When Zapier detects a new Notion item, it takes an immediate snapshot of the row at that exact second,... | 🟡 `MEDIUM` | [**Solution**](cases/zap-glitching.md) |

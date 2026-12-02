@@ -13,9 +13,9 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 
 ### 📊 Real-Time Operations Telemetry
-- **Total Production Incidents Documented**: `209`
+- **Total Production Incidents Documented**: `210`
 - **Active Incident Resolvers**: Automated Production Radar + Lead SRE Engineer
-- **Breakdown by Platform**: **n8n**: 116 | **Automation Engine**: 37 | **Make.com**: 34 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3 | **Zapier**: 1
+- **Breakdown by Platform**: **n8n**: 117 | **Automation Engine**: 37 | **Make.com**: 34 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3 | **Zapier**: 1
 - **Average Diagnosis & Root-Cause Pinpoint**: `< 15 Minutes`
 
 ---
@@ -24,6 +24,7 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 | Ecosystem | Incident Summary | Root Cause Snapshot | Severity | Resolution Guide |
 |:----------|:-----------------|:--------------------|:--------:|:----------------:|
+| **n8n** | [My n8n AI agent forgets everything between runs. How are you persisting state?](cases/my-n8n-ai-agent-forgets-everything-between-runs-how-are-you-persi.html) | The failure mode comes from mixing deterministic transactional state with cognitive memory. Dumping a growing table of raw history into context causes attention drift and halluc... | 🟡 `MEDIUM` | [**View Solution →**](cases/my-n8n-ai-agent-forgets-everything-between-runs-how-are-you-persi.html) |
 | **n8n** | [N8n 3.4.1 standalone Agents: Microsoft Foundry models fail with function tools and reasoning_effort](cases/n8n-3-4-1-standalone-agents-microsoft-foundry-models-fail-with-fu.html) | The standalone Agent Builder in n8n does not yet expose model-level parameter overrides or support the `/v1/responses` endpoint. Under the hood, standalone agents build requests... | 🟡 `MEDIUM` | [**View Solution →**](cases/n8n-3-4-1-standalone-agents-microsoft-foundry-models-fail-with-fu.html) |
 | **Make.com** | [Phone number Help](cases/phone-number-help.html) | In Make, the second parameter of `replace()` is evaluated as a regular expression, and text inputs do not use quotation marks. If you entered `"."`, Make searches for literal qu... | 🟡 `MEDIUM` | [**View Solution →**](cases/phone-number-help.html) |
 | **Zapier** | [Zap Glitching](cases/zap-glitching.html) | A Delay step won't refresh data that was already captured by your trigger. When Zapier detects a new Notion item, it takes an immediate snapshot of the row at that exact second,... | 🟡 `MEDIUM` | [**View Solution →**](cases/zap-glitching.html) |

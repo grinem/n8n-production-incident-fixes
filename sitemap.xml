@@ -7,6 +7,12 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://hooktriage.com/cases/my-n8n-ai-agent-forgets-everything-between-runs-how-are-you-persi.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://hooktriage.com/cases/n8n-3-4-1-standalone-agents-microsoft-foundry-models-fail-with-fu.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
