@@ -19,7 +19,7 @@ slug: "how-do-you-send-extraction-results-to-a-human-when-the-model-give"
 ## Incident Metadata
 - **Platform / Ecosystem**: `n8n`
 - **Incident Severity**: `CRITICAL`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-11-30T18:40:57.881869`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
