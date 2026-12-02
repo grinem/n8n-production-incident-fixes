@@ -7,6 +7,18 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://hooktriage.com/cases/google-safe-browsing-flags-self-hosted-n8n-during-chatgpt-mcp-oau.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hooktriage.com/cases/can-n8n-detect-whatsapp-online-status-through-webhooks.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://hooktriage.com/cases/active-instant-webhook-accepts-requests-but-scenario-does-not-sta.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>

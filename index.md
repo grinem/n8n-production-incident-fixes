@@ -13,9 +13,9 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 
 ### 📊 Real-Time Operations Telemetry
-- **Total Production Incidents Documented**: `211`
+- **Total Production Incidents Documented**: `213`
 - **Active Incident Resolvers**: Automated Production Radar + Lead SRE Engineer
-- **Breakdown by Platform**: **n8n**: 117 | **Automation Engine**: 37 | **Make.com**: 35 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3 | **Zapier**: 1
+- **Breakdown by Platform**: **n8n**: 119 | **Automation Engine**: 37 | **Make.com**: 35 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3 | **Zapier**: 1
 - **Average Diagnosis & Root-Cause Pinpoint**: `< 15 Minutes`
 
 ---
@@ -24,6 +24,8 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 | Ecosystem | Incident Summary | Root Cause Snapshot | Severity | Resolution Guide |
 |:----------|:-----------------|:--------------------|:--------:|:----------------:|
+| **n8n** | [Google Safe Browsing flags self-hosted n8n during ChatGPT MCP OAuth connection](cases/google-safe-browsing-flags-self-hosted-n8n-during-chatgpt-mcp-oau.html) | Google Safe Browsing flags private self-hosted domains with "Deceptive pages" whenever an automated scanner encounters an unindexed password or OAuth consent screen on a domain ... | 🟡 `MEDIUM` | [**View Solution →**](cases/google-safe-browsing-flags-self-hosted-n8n-during-chatgpt-mcp-oau.html) |
+| **n8n** | [Can n8n detect WhatsApp online status through webhooks?](cases/can-n8n-detect-whatsapp-online-status-through-webhooks.html) | The WhatsApp Cloud API deliberately isolates message delivery telemetry from client presence. Meta's official webhooks only expose message-level lifecycle states (`sent`, `deliv... | 🟡 `MEDIUM` | [**View Solution →**](cases/can-n8n-detect-whatsapp-online-status-through-webhooks.html) |
 | **Make.com** | [Active instant webhook accepts requests, but scenario does not start and queue fills up](cases/active-instant-webhook-accepts-requests-but-scenario-does-not-sta.html) | When a scenario fails during pre-flight initialization (like your 400 error on connection verification), Make halts the scenario runner at stage 0 and stops pulling from the que... | 🔴 `CRITICAL` | [**View Solution →**](cases/active-instant-webhook-accepts-requests-but-scenario-does-not-sta.html) |
 | **n8n** | [My n8n AI agent forgets everything between runs. How are you persisting state?](cases/my-n8n-ai-agent-forgets-everything-between-runs-how-are-you-persi.html) | The failure mode comes from mixing deterministic transactional state with cognitive memory. Dumping a growing table of raw history into context causes attention drift and halluc... | 🟡 `MEDIUM` | [**View Solution →**](cases/my-n8n-ai-agent-forgets-everything-between-runs-how-are-you-persi.html) |
 | **n8n** | [N8n 3.4.1 standalone Agents: Microsoft Foundry models fail with function tools and reasoning_effort](cases/n8n-3-4-1-standalone-agents-microsoft-foundry-models-fail-with-fu.html) | The standalone Agent Builder in n8n does not yet expose model-level parameter overrides or support the `/v1/responses` endpoint. Under the hood, standalone agents build requests... | 🟡 `MEDIUM` | [**View Solution →**](cases/n8n-3-4-1-standalone-agents-microsoft-foundry-models-fail-with-fu.html) |
