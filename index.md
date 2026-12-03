@@ -13,9 +13,9 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 
 ### 📊 Real-Time Operations Telemetry
-- **Total Production Incidents Documented**: `215`
+- **Total Production Incidents Documented**: `216`
 - **Active Incident Resolvers**: Automated Production Radar + Lead SRE Engineer
-- **Breakdown by Platform**: **n8n**: 120 | **Automation Engine**: 37 | **Make.com**: 36 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3 | **Zapier**: 1
+- **Breakdown by Platform**: **n8n**: 120 | **Make.com**: 37 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3 | **Zapier**: 1
 - **Average Diagnosis & Root-Cause Pinpoint**: `< 15 Minutes`
 
 ---
@@ -24,6 +24,7 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 | Ecosystem | Incident Summary | Root Cause Snapshot | Severity | Resolution Guide |
 |:----------|:-----------------|:--------------------|:--------:|:----------------:|
+| **Make.com** | [How do I distinguish an empty Google Calendar search from a failed request?](cases/how-do-i-distinguish-an-empty-google-calendar-search-from-a-faile.html) | Make handles empty search results by emitting 0 bundles, which silently halts downstream execution without triggering error handlers. Because of that, placing your booking confi... | 🔴 `CRITICAL` | [**View Solution →**](cases/how-do-i-distinguish-an-empty-google-calendar-search-from-a-faile.html) |
 | **Make.com** | [Can a custom app use Make’s OAuth state in a signed preauthorization request?](cases/can-a-custom-app-use-make-s-oauth-state-in-a-signed-preauthorizat.html) | Make handles the OAuth 2 `state` parameter strictly under the hood for CSRF protection, generating its own internal token only when compiling the browser redirect and validating... | 🟡 `MEDIUM` | [**View Solution →**](cases/can-a-custom-app-use-make-s-oauth-state-in-a-signed-preauthorizat.html) |
 | **n8n** | [Title: Google Calendar node executes both outputs when using Always Output Data and Continue (using error output)](cases/title-google-calendar-node-executes-both-outputs-when-using-alway.html) | When *Continue (using error output)* is enabled, failures route the error item strictly to output index 1. Because output index 0 (main) is left with zero items, *Always Output ... | 🟠 `HIGH` | [**View Solution →**](cases/title-google-calendar-node-executes-both-outputs-when-using-alway.html) |
 | **n8n** | [Google Safe Browsing flags self-hosted n8n during ChatGPT MCP OAuth connection](cases/google-safe-browsing-flags-self-hosted-n8n-during-chatgpt-mcp-oau.html) | Google Safe Browsing flags private self-hosted domains with "Deceptive pages" whenever an automated scanner encounters an unindexed password or OAuth consent screen on a domain ... | 🟡 `MEDIUM` | [**View Solution →**](cases/google-safe-browsing-flags-self-hosted-n8n-during-chatgpt-mcp-oau.html) |

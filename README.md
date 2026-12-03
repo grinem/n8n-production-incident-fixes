@@ -1,7 +1,7 @@
 # 🛠️ n8n & Low-Code Production Incident Fixes (Live Knowledge Base)
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Showcase-brightgreen?style=flat-square&logo=github)](https://grinem.github.io/n8n-production-incident-fixes/)
-[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-215%20Verified-blue?style=flat-square)](cases/)
+[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-216%20Verified-blue?style=flat-square)](cases/)
 [![Emergency SLA](https://img.shields.io/badge/Incident%20SLA-%3C%206%20Hours-orange?style=flat-square)](https://hooktriage.com/#triage)
 [![Async Triage](https://img.shields.io/badge/Async%20Triage-Zero%20Calls-success?style=flat-square)](https://hooktriage.com/#triage)
 
@@ -38,10 +38,11 @@ All incident post-mortems in this repository are autonomously generated and sync
 
 ---
 
-## 📚 Documented Production Incidents (215)
+## 📚 Documented Production Incidents (216)
 
 | Ecosystem | Incident Case Study | Root Cause Snapshot | Severity | Solution Link |
 |:----------|:--------------------|:--------------------|:--------:|:-------------:|
+| **Make.com** | [How do I distinguish an empty Google Calendar search from a failed request?](cases/how-do-i-distinguish-an-empty-google-calendar-search-from-a-faile.md) | Make handles empty search results by emitting 0 bundles, which silently halts downstream execution without triggering error handlers. Because of that, placing your booking confi... | 🔴 `CRITICAL` | [**Solution**](cases/how-do-i-distinguish-an-empty-google-calendar-search-from-a-faile.md) |
 | **Make.com** | [Can a custom app use Make’s OAuth state in a signed preauthorization request?](cases/can-a-custom-app-use-make-s-oauth-state-in-a-signed-preauthorizat.md) | Make handles the OAuth 2 `state` parameter strictly under the hood for CSRF protection, generating its own internal token only when compiling the browser redirect and validating... | 🟡 `MEDIUM` | [**Solution**](cases/can-a-custom-app-use-make-s-oauth-state-in-a-signed-preauthorizat.md) |
 | **n8n** | [Title: Google Calendar node executes both outputs when using Always Output Data and Continue (using error output)](cases/title-google-calendar-node-executes-both-outputs-when-using-alway.md) | When *Continue (using error output)* is enabled, failures route the error item strictly to output index 1. Because output index 0 (main) is left with zero items, *Always Output ... | 🟠 `HIGH` | [**Solution**](cases/title-google-calendar-node-executes-both-outputs-when-using-alway.md) |
 | **n8n** | [Google Safe Browsing flags self-hosted n8n during ChatGPT MCP OAuth connection](cases/google-safe-browsing-flags-self-hosted-n8n-during-chatgpt-mcp-oau.md) | Google Safe Browsing flags private self-hosted domains with "Deceptive pages" whenever an automated scanner encounters an unindexed password or OAuth consent screen on a domain ... | 🟡 `MEDIUM` | [**Solution**](cases/google-safe-browsing-flags-self-hosted-n8n-during-chatgpt-mcp-oau.md) |
