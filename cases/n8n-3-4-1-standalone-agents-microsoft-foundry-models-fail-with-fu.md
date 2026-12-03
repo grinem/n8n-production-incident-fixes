@@ -19,7 +19,7 @@ slug: "n8n-3-4-1-standalone-agents-microsoft-foundry-models-fail-with-fu"
 ## Incident Metadata
 - **Platform / Ecosystem**: `n8n`
 - **Incident Severity**: `MEDIUM`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-12-01T11:01:01.084881`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
