@@ -19,7 +19,7 @@ slug: "active-instant-webhook-accepts-requests-but-scenario-does-not-sta"
 ## Incident Metadata
 - **Platform / Ecosystem**: `Make.com`
 - **Incident Severity**: `CRITICAL`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-12-02T11:23:39.453252`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
