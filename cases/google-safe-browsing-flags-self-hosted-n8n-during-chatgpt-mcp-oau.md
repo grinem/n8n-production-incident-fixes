@@ -19,7 +19,7 @@ slug: "google-safe-browsing-flags-self-hosted-n8n-during-chatgpt-mcp-oau"
 ## Incident Metadata
 - **Platform / Ecosystem**: `n8n`
 - **Incident Severity**: `MEDIUM`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-12-02T13:47:36.717879`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
