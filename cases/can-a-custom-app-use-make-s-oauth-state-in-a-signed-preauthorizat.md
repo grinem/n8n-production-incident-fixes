@@ -19,7 +19,7 @@ slug: "can-a-custom-app-use-make-s-oauth-state-in-a-signed-preauthorizat"
 ## Incident Metadata
 - **Platform / Ecosystem**: `Make.com`
 - **Incident Severity**: `MEDIUM`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-12-03T11:01:13.672188`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
