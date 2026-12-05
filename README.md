@@ -1,7 +1,7 @@
 # 🛠️ n8n & Low-Code Production Incident Fixes (Live Knowledge Base)
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Showcase-brightgreen?style=flat-square&logo=github)](https://grinem.github.io/n8n-production-incident-fixes/)
-[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-217%20Verified-blue?style=flat-square)](cases/)
+[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-218%20Verified-blue?style=flat-square)](cases/)
 [![Emergency SLA](https://img.shields.io/badge/Incident%20SLA-%3C%206%20Hours-orange?style=flat-square)](https://hooktriage.com/#triage)
 [![Async Triage](https://img.shields.io/badge/Async%20Triage-Zero%20Calls-success?style=flat-square)](https://hooktriage.com/#triage)
 
@@ -38,10 +38,11 @@ All incident post-mortems in this repository are autonomously generated and sync
 
 ---
 
-## 📚 Documented Production Incidents (217)
+## 📚 Documented Production Incidents (218)
 
 | Ecosystem | Incident Case Study | Root Cause Snapshot | Severity | Solution Link |
 |:----------|:--------------------|:--------------------|:--------:|:-------------:|
+| **n8n** | [How to avoid loops with returning webhooks?](cases/how-to-avoid-loops-with-returning-webhooks.md) | Handling bidirectional webhook loops usually comes down to two standard patterns when the source app doesn't differentiate between human and API edits. | 🟡 `MEDIUM` | [**Solution**](cases/how-to-avoid-loops-with-returning-webhooks.md) |
 | **Make.com** | [WhatsApp Business Coexistence – Connection verification failed with error 400](cases/whatsapp-business-coexistence-connection-verification-failed-with.md) | Error 400 during the final verification step usually means Meta rejected the Cloud API registration payload right after the mobile handshake. In Coexistence mode, this happens m... | 🟠 `HIGH` | [**Solution**](cases/whatsapp-business-coexistence-connection-verification-failed-with.md) |
 | **Make.com** | [How do I distinguish an empty Google Calendar search from a failed request?](cases/how-do-i-distinguish-an-empty-google-calendar-search-from-a-faile.md) | Make handles empty search results by emitting 0 bundles, which silently halts downstream execution without triggering error handlers. Because of that, placing your booking confi... | 🔴 `CRITICAL` | [**Solution**](cases/how-do-i-distinguish-an-empty-google-calendar-search-from-a-faile.md) |
 | **Make.com** | [Can a custom app use Make’s OAuth state in a signed preauthorization request?](cases/can-a-custom-app-use-make-s-oauth-state-in-a-signed-preauthorizat.md) | Make handles the OAuth 2 `state` parameter strictly under the hood for CSRF protection, generating its own internal token only when compiling the browser redirect and validating... | 🟡 `MEDIUM` | [**Solution**](cases/can-a-custom-app-use-make-s-oauth-state-in-a-signed-preauthorizat.md) |
