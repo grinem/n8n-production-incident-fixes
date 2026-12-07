@@ -13,7 +13,8 @@
 - Sitemap: https://hooktriage.com/sitemap.xml
 - Maintainer GitHub Profile: https://github.com/grinem
 
-## Documented Production Incidents (218)
+## Documented Production Incidents (219)
+- [n8n] WhatsApp AI Agent – Repeated Messages and Human Handoff Problem: https://hooktriage.com/cases/whatsapp-ai-agent-repeated-messages-and-human-handoff-problem.html - Root Cause: Meta's WhatsApp Cloud API requires an immediate 200 OK response within 3 seconds; if the AI Agent takes longer to run, Meta assumes delivery failed and repeatedly retries the sa...
 - [n8n] How to avoid loops with returning webhooks?: https://hooktriage.com/cases/how-to-avoid-loops-with-returning-webhooks.html - Root Cause: Handling bidirectional webhook loops usually comes down to two standard patterns when the source app doesn't differentiate between human and API edits.
 - [Make.com] WhatsApp Business Coexistence – Connection verification failed with error 400: https://hooktriage.com/cases/whatsapp-business-coexistence-connection-verification-failed-with.html - Root Cause: Error 400 during the final verification step usually means Meta rejected the Cloud API registration payload right after the mobile handshake. In Coexistence mode, this happens m...
 - [Make.com] How do I distinguish an empty Google Calendar search from a failed request?: https://hooktriage.com/cases/how-do-i-distinguish-an-empty-google-calendar-search-from-a-faile.html - Root Cause: Make handles empty search results by emitting 0 bundles, which silently halts downstream execution without triggering error handlers. Because of that, placing your booking confi...

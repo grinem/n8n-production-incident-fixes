@@ -13,9 +13,9 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 
 ### 📊 Real-Time Operations Telemetry
-- **Total Production Incidents Documented**: `218`
+- **Total Production Incidents Documented**: `219`
 - **Active Incident Resolvers**: Automated Production Radar + Lead SRE Engineer
-- **Breakdown by Platform**: **n8n**: 121 | **Make.com**: 38 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3 | **Zapier**: 1
+- **Breakdown by Platform**: **n8n**: 122 | **Make.com**: 38 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3 | **Zapier**: 1
 - **Average Diagnosis & Root-Cause Pinpoint**: `< 15 Minutes`
 
 ---
@@ -24,6 +24,7 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 | Ecosystem | Incident Summary | Root Cause Snapshot | Severity | Resolution Guide |
 |:----------|:-----------------|:--------------------|:--------:|:----------------:|
+| **n8n** | [WhatsApp AI Agent – Repeated Messages and Human Handoff Problem](cases/whatsapp-ai-agent-repeated-messages-and-human-handoff-problem.html) | Meta's WhatsApp Cloud API requires an immediate 200 OK response within 3 seconds; if the AI Agent takes longer to run, Meta assumes delivery failed and repeatedly retries the sa... | 🟡 `MEDIUM` | [**View Solution →**](cases/whatsapp-ai-agent-repeated-messages-and-human-handoff-problem.html) |
 | **n8n** | [How to avoid loops with returning webhooks?](cases/how-to-avoid-loops-with-returning-webhooks.html) | Handling bidirectional webhook loops usually comes down to two standard patterns when the source app doesn't differentiate between human and API edits. | 🟡 `MEDIUM` | [**View Solution →**](cases/how-to-avoid-loops-with-returning-webhooks.html) |
 | **Make.com** | [WhatsApp Business Coexistence – Connection verification failed with error 400](cases/whatsapp-business-coexistence-connection-verification-failed-with.html) | Error 400 during the final verification step usually means Meta rejected the Cloud API registration payload right after the mobile handshake. In Coexistence mode, this happens m... | 🟠 `HIGH` | [**View Solution →**](cases/whatsapp-business-coexistence-connection-verification-failed-with.html) |
 | **Make.com** | [How do I distinguish an empty Google Calendar search from a failed request?](cases/how-do-i-distinguish-an-empty-google-calendar-search-from-a-faile.html) | Make handles empty search results by emitting 0 bundles, which silently halts downstream execution without triggering error handlers. Because of that, placing your booking confi... | 🔴 `CRITICAL` | [**View Solution →**](cases/how-do-i-distinguish-an-empty-google-calendar-search-from-a-faile.html) |
