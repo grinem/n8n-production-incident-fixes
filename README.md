@@ -1,7 +1,7 @@
 # 🛠️ n8n & Low-Code Production Incident Fixes (Live Knowledge Base)
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Showcase-brightgreen?style=flat-square&logo=github)](https://grinem.github.io/n8n-production-incident-fixes/)
-[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-219%20Verified-blue?style=flat-square)](cases/)
+[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-220%20Verified-blue?style=flat-square)](cases/)
 [![Emergency SLA](https://img.shields.io/badge/Incident%20SLA-%3C%206%20Hours-orange?style=flat-square)](https://hooktriage.com/#triage)
 [![Async Triage](https://img.shields.io/badge/Async%20Triage-Zero%20Calls-success?style=flat-square)](https://hooktriage.com/#triage)
 
@@ -38,10 +38,11 @@ All incident post-mortems in this repository are autonomously generated and sync
 
 ---
 
-## 📚 Documented Production Incidents (219)
+## 📚 Documented Production Incidents (220)
 
 | Ecosystem | Incident Case Study | Root Cause Snapshot | Severity | Solution Link |
 |:----------|:--------------------|:--------------------|:--------:|:-------------:|
+| **n8n** | [Estou com Problemas para Conectar MCP (Claude, Notion)](cases/estou-com-problemas-para-conectar-mcp-claude-notion.md) | Those `ofid_` strings are Claude OAuth Failure IDs triggered when the token exchange or silent refresh fails against Notion or your n8n MCP endpoint. Following a temporary billi... | 🔴 `CRITICAL` | [**Solution**](cases/estou-com-problemas-para-conectar-mcp-claude-notion.md) |
 | **n8n** | [WhatsApp AI Agent – Repeated Messages and Human Handoff Problem](cases/whatsapp-ai-agent-repeated-messages-and-human-handoff-problem.md) | Meta's WhatsApp Cloud API requires an immediate 200 OK response within 3 seconds; if the AI Agent takes longer to run, Meta assumes delivery failed and repeatedly retries the sa... | 🟡 `MEDIUM` | [**Solution**](cases/whatsapp-ai-agent-repeated-messages-and-human-handoff-problem.md) |
 | **n8n** | [How to avoid loops with returning webhooks?](cases/how-to-avoid-loops-with-returning-webhooks.md) | Handling bidirectional webhook loops usually comes down to two standard patterns when the source app doesn't differentiate between human and API edits. | 🟡 `MEDIUM` | [**Solution**](cases/how-to-avoid-loops-with-returning-webhooks.md) |
 | **Make.com** | [WhatsApp Business Coexistence – Connection verification failed with error 400](cases/whatsapp-business-coexistence-connection-verification-failed-with.md) | Error 400 during the final verification step usually means Meta rejected the Cloud API registration payload right after the mobile handshake. In Coexistence mode, this happens m... | 🟠 `HIGH` | [**Solution**](cases/whatsapp-business-coexistence-connection-verification-failed-with.md) |
