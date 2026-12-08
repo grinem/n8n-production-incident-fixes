@@ -13,7 +13,8 @@
 - Sitemap: https://hooktriage.com/sitemap.xml
 - Maintainer GitHub Profile: https://github.com/grinem
 
-## Documented Production Incidents (220)
+## Documented Production Incidents (221)
+- [n8n] My error workflow sent me 40 emails in an hour when one API went down: https://hooktriage.com/cases/my-error-workflow-sent-me-40-emails-in-an-hour-when-one-api-went.html - Root Cause: Your small table idea is indeed the standard approach—n8n Error Workflows are strictly stateless execution listeners with zero built-in debouncing or rate-limiting. Workflow sta...
 - [n8n] Estou com Problemas para Conectar MCP (Claude, Notion): https://hooktriage.com/cases/estou-com-problemas-para-conectar-mcp-claude-notion.html - Root Cause: Those `ofid_` strings are Claude OAuth Failure IDs triggered when the token exchange or silent refresh fails against Notion or your n8n MCP endpoint. Following a temporary billi...
 - [n8n] WhatsApp AI Agent – Repeated Messages and Human Handoff Problem: https://hooktriage.com/cases/whatsapp-ai-agent-repeated-messages-and-human-handoff-problem.html - Root Cause: Meta's WhatsApp Cloud API requires an immediate 200 OK response within 3 seconds; if the AI Agent takes longer to run, Meta assumes delivery failed and repeatedly retries the sa...
 - [n8n] How to avoid loops with returning webhooks?: https://hooktriage.com/cases/how-to-avoid-loops-with-returning-webhooks.html - Root Cause: Handling bidirectional webhook loops usually comes down to two standard patterns when the source app doesn't differentiate between human and API edits.
