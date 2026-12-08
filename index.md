@@ -13,9 +13,9 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 
 ### 📊 Real-Time Operations Telemetry
-- **Total Production Incidents Documented**: `221`
+- **Total Production Incidents Documented**: `222`
 - **Active Incident Resolvers**: Automated Production Radar + Lead SRE Engineer
-- **Breakdown by Platform**: **n8n**: 124 | **Make.com**: 38 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3 | **Zapier**: 1
+- **Breakdown by Platform**: **n8n**: 124 | **Make.com**: 39 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3 | **Zapier**: 1
 - **Average Diagnosis & Root-Cause Pinpoint**: `< 15 Minutes`
 
 ---
@@ -24,6 +24,7 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 | Ecosystem | Incident Summary | Root Cause Snapshot | Severity | Resolution Guide |
 |:----------|:-----------------|:--------------------|:--------:|:----------------:|
+| **Make.com** | [Make Android APK (v2.0.9) on HONOR (MagicOS): Events logged locally but not triggering scenarios, empty caller number, and QR pairing "Unknown error"](cases/make-android-apk-v2-0-9-on-honor-magicos-events-logged-locally-bu.html) | On MagicOS, standard battery optimization toggles aren't enough: go to Settings > Apps > Apps > Make > App Launch, switch it from "Manage automatically" to "Manage manually", an... | 🟠 `HIGH` | [**View Solution →**](cases/make-android-apk-v2-0-9-on-honor-magicos-events-logged-locally-bu.html) |
 | **n8n** | [My error workflow sent me 40 emails in an hour when one API went down](cases/my-error-workflow-sent-me-40-emails-in-an-hour-when-one-api-went.html) | Your small table idea is indeed the standard approach—n8n Error Workflows are strictly stateless execution listeners with zero built-in debouncing or rate-limiting. Workflow sta... | 🟠 `HIGH` | [**View Solution →**](cases/my-error-workflow-sent-me-40-emails-in-an-hour-when-one-api-went.html) |
 | **n8n** | [Estou com Problemas para Conectar MCP (Claude, Notion)](cases/estou-com-problemas-para-conectar-mcp-claude-notion.html) | Those `ofid_` strings are Claude OAuth Failure IDs triggered when the token exchange or silent refresh fails against Notion or your n8n MCP endpoint. Following a temporary billi... | 🔴 `CRITICAL` | [**View Solution →**](cases/estou-com-problemas-para-conectar-mcp-claude-notion.html) |
 | **n8n** | [WhatsApp AI Agent – Repeated Messages and Human Handoff Problem](cases/whatsapp-ai-agent-repeated-messages-and-human-handoff-problem.html) | Meta's WhatsApp Cloud API requires an immediate 200 OK response within 3 seconds; if the AI Agent takes longer to run, Meta assumes delivery failed and repeatedly retries the sa... | 🟡 `MEDIUM` | [**View Solution →**](cases/whatsapp-ai-agent-repeated-messages-and-human-handoff-problem.html) |
