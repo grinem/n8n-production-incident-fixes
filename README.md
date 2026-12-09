@@ -1,7 +1,7 @@
 # 🛠️ n8n & Low-Code Production Incident Fixes (Live Knowledge Base)
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Showcase-brightgreen?style=flat-square&logo=github)](https://grinem.github.io/n8n-production-incident-fixes/)
-[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-223%20Verified-blue?style=flat-square)](cases/)
+[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-224%20Verified-blue?style=flat-square)](cases/)
 [![Emergency SLA](https://img.shields.io/badge/Incident%20SLA-%3C%206%20Hours-orange?style=flat-square)](https://hooktriage.com/#triage)
 [![Async Triage](https://img.shields.io/badge/Async%20Triage-Zero%20Calls-success?style=flat-square)](https://hooktriage.com/#triage)
 
@@ -38,10 +38,11 @@ All incident post-mortems in this repository are autonomously generated and sync
 
 ---
 
-## 📚 Documented Production Incidents (223)
+## 📚 Documented Production Incidents (224)
 
 | Ecosystem | Incident Case Study | Root Cause Snapshot | Severity | Solution Link |
 |:----------|:--------------------|:--------------------|:--------:|:-------------:|
+| **n8n** | [How do i make product videos for every SKU without a studio? (n8n+Shopify)](cases/how-do-i-make-product-videos-for-every-sku-without-a-studio-n8n-s.md) | Never let an active workflow hang waiting on long rendering jobs, as holding execution threads open will quickly exhaust your worker pool and trigger reverse-proxy timeouts. The... | 🟠 `HIGH` | [**Solution**](cases/how-do-i-make-product-videos-for-every-sku-without-a-studio-n8n-s.md) |
 | **Make.com** | [Owner account – Roleman service not responding and Gmail connection errors](cases/owner-account-roleman-service-not-responding-and-gmail-connection.md) | The `ECONNREFUSED 172.20.251.172:3102` error on Roleman is an internal Make infrastructure outage. Their backend authorization service crashed or stopped responding, which cause... | 🔴 `CRITICAL` | [**Solution**](cases/owner-account-roleman-service-not-responding-and-gmail-connection.md) |
 | **Make.com** | [Make Android APK (v2.0.9) on HONOR (MagicOS): Events logged locally but not triggering scenarios, empty caller number, and QR pairing "Unknown error"](cases/make-android-apk-v2-0-9-on-honor-magicos-events-logged-locally-bu.md) | On MagicOS, standard battery optimization toggles aren't enough: go to Settings > Apps > Apps > Make > App Launch, switch it from "Manage automatically" to "Manage manually", an... | 🟠 `HIGH` | [**Solution**](cases/make-android-apk-v2-0-9-on-honor-magicos-events-logged-locally-bu.md) |
 | **n8n** | [My error workflow sent me 40 emails in an hour when one API went down](cases/my-error-workflow-sent-me-40-emails-in-an-hour-when-one-api-went.md) | Your small table idea is indeed the standard approach—n8n Error Workflows are strictly stateless execution listeners with zero built-in debouncing or rate-limiting. Workflow sta... | 🟠 `HIGH` | [**Solution**](cases/my-error-workflow-sent-me-40-emails-in-an-hour-when-one-api-went.md) |

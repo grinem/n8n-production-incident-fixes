@@ -13,9 +13,9 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 
 ### 📊 Real-Time Operations Telemetry
-- **Total Production Incidents Documented**: `223`
+- **Total Production Incidents Documented**: `224`
 - **Active Incident Resolvers**: Automated Production Radar + Lead SRE Engineer
-- **Breakdown by Platform**: **n8n**: 124 | **Make.com**: 40 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3 | **Zapier**: 1
+- **Breakdown by Platform**: **n8n**: 125 | **Make.com**: 40 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3 | **Zapier**: 1
 - **Average Diagnosis & Root-Cause Pinpoint**: `< 15 Minutes`
 
 ---
@@ -24,6 +24,7 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 | Ecosystem | Incident Summary | Root Cause Snapshot | Severity | Resolution Guide |
 |:----------|:-----------------|:--------------------|:--------:|:----------------:|
+| **n8n** | [How do i make product videos for every SKU without a studio? (n8n+Shopify)](cases/how-do-i-make-product-videos-for-every-sku-without-a-studio-n8n-s.html) | Never let an active workflow hang waiting on long rendering jobs, as holding execution threads open will quickly exhaust your worker pool and trigger reverse-proxy timeouts. The... | 🟠 `HIGH` | [**View Solution →**](cases/how-do-i-make-product-videos-for-every-sku-without-a-studio-n8n-s.html) |
 | **Make.com** | [Owner account – Roleman service not responding and Gmail connection errors](cases/owner-account-roleman-service-not-responding-and-gmail-connection.html) | The `ECONNREFUSED 172.20.251.172:3102` error on Roleman is an internal Make infrastructure outage. Their backend authorization service crashed or stopped responding, which cause... | 🔴 `CRITICAL` | [**View Solution →**](cases/owner-account-roleman-service-not-responding-and-gmail-connection.html) |
 | **Make.com** | [Make Android APK (v2.0.9) on HONOR (MagicOS): Events logged locally but not triggering scenarios, empty caller number, and QR pairing "Unknown error"](cases/make-android-apk-v2-0-9-on-honor-magicos-events-logged-locally-bu.html) | On MagicOS, standard battery optimization toggles aren't enough: go to Settings > Apps > Apps > Make > App Launch, switch it from "Manage automatically" to "Manage manually", an... | 🟠 `HIGH` | [**View Solution →**](cases/make-android-apk-v2-0-9-on-honor-magicos-events-logged-locally-bu.html) |
 | **n8n** | [My error workflow sent me 40 emails in an hour when one API went down](cases/my-error-workflow-sent-me-40-emails-in-an-hour-when-one-api-went.html) | Your small table idea is indeed the standard approach—n8n Error Workflows are strictly stateless execution listeners with zero built-in debouncing or rate-limiting. Workflow sta... | 🟠 `HIGH` | [**View Solution →**](cases/my-error-workflow-sent-me-40-emails-in-an-hour-when-one-api-went.html) |
