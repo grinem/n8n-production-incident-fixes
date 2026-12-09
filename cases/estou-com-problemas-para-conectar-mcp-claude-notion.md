@@ -19,7 +19,7 @@ slug: "estou-com-problemas-para-conectar-mcp-claude-notion"
 ## Incident Metadata
 - **Platform / Ecosystem**: `n8n`
 - **Incident Severity**: `CRITICAL`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-12-07T15:41:52.476799`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
