@@ -1,7 +1,7 @@
 # 🛠️ n8n & Low-Code Production Incident Fixes (Live Knowledge Base)
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Showcase-brightgreen?style=flat-square&logo=github)](https://grinem.github.io/n8n-production-incident-fixes/)
-[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-226%20Verified-blue?style=flat-square)](cases/)
+[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-227%20Verified-blue?style=flat-square)](cases/)
 [![Emergency SLA](https://img.shields.io/badge/Incident%20SLA-%3C%206%20Hours-orange?style=flat-square)](https://hooktriage.com/#triage)
 [![Async Triage](https://img.shields.io/badge/Async%20Triage-Zero%20Calls-success?style=flat-square)](https://hooktriage.com/#triage)
 
@@ -38,10 +38,11 @@ All incident post-mortems in this repository are autonomously generated and sync
 
 ---
 
-## 📚 Documented Production Incidents (226)
+## 📚 Documented Production Incidents (227)
 
 | Ecosystem | Incident Case Study | Root Cause Snapshot | Severity | Solution Link |
 |:----------|:--------------------|:--------------------|:--------:|:-------------:|
+| **n8n** | [How are you handling duplicate webhook deliveries in production? (Stripe / Telegram / form retries creating double records)](cases/how-are-you-handling-duplicate-webhook-deliveries-in-production-s.md) | Answering immediately with a 200 OK via a Respond to Webhook node before executing business logic is standard practice, as providers like Stripe will aggressively retry after 10... | 🟡 `MEDIUM` | [**Solution**](cases/how-are-you-handling-duplicate-webhook-deliveries-in-production-s.md) |
 | **n8n** | [Best way to turn a product feed into short videos inside n8n?](cases/best-way-to-turn-a-product-feed-into-short-videos-inside-n8n.md) | Active polling loops inside a single execution tie up worker memory and generate unnecessary execution log bloat, especially if multiple products go live concurrently. If your v... | 🟠 `HIGH` | [**Solution**](cases/best-way-to-turn-a-product-feed-into-short-videos-inside-n8n.md) |
 | **n8n** | [Loop issue _ PenCal](cases/loop-issue-pencal.md) | This usually happens when an execution branch inside the loop doesn't feed back into the Loop node properly, or when an intermediate node returns zero items. In n8n, every branc... | 🟡 `MEDIUM` | [**Solution**](cases/loop-issue-pencal.md) |
 | **n8n** | [How do i make product videos for every SKU without a studio? (n8n+Shopify)](cases/how-do-i-make-product-videos-for-every-sku-without-a-studio-n8n-s.md) | Never let an active workflow hang waiting on long rendering jobs, as holding execution threads open will quickly exhaust your worker pool and trigger reverse-proxy timeouts. The... | 🟠 `HIGH` | [**Solution**](cases/how-do-i-make-product-videos-for-every-sku-without-a-studio-n8n-s.md) |
