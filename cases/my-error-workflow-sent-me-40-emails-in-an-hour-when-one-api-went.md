@@ -19,7 +19,7 @@ slug: "my-error-workflow-sent-me-40-emails-in-an-hour-when-one-api-went"
 ## Incident Metadata
 - **Platform / Ecosystem**: `n8n`
 - **Incident Severity**: `HIGH`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-12-08T10:40:51.662188`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
