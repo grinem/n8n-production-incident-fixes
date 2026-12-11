@@ -19,7 +19,7 @@ slug: "best-way-to-turn-a-product-feed-into-short-videos-inside-n8n"
 ## Incident Metadata
 - **Platform / Ecosystem**: `n8n`
 - **Incident Severity**: `HIGH`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-12-09T17:01:21.816370`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
