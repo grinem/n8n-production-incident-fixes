@@ -19,7 +19,7 @@ slug: "owner-account-roleman-service-not-responding-and-gmail-connection"
 ## Incident Metadata
 - **Platform / Ecosystem**: `Make.com`
 - **Incident Severity**: `CRITICAL`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-12-09T07:41:35.648114`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
