@@ -13,9 +13,9 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 
 ### 📊 Real-Time Operations Telemetry
-- **Total Production Incidents Documented**: `231`
+- **Total Production Incidents Documented**: `232`
 - **Active Incident Resolvers**: Automated Production Radar + Lead SRE Engineer
-- **Breakdown by Platform**: **n8n**: 130 | **Make.com**: 42 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3 | **Zapier**: 1
+- **Breakdown by Platform**: **n8n**: 131 | **Make.com**: 42 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3 | **Zapier**: 1
 - **Average Diagnosis & Root-Cause Pinpoint**: `< 15 Minutes`
 
 ---
@@ -24,6 +24,7 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 | Ecosystem | Incident Summary | Root Cause Snapshot | Severity | Resolution Guide |
 |:----------|:-----------------|:--------------------|:--------:|:----------------:|
+| **n8n** | [Keep running into a 404 error with claude but I am not using it in the automation. No matter what I try I can't build with the ai agent](cases/keep-running-into-a-404-error-with-claude-but-i-am-not-using-it-i.html) | That specific error comes directly from n8n's backend proxy service on Google Cloud Vertex AI, which powers the canvas "Build with AI" generator. The service is attempting to qu... | 🟠 `HIGH` | [**View Solution →**](cases/keep-running-into-a-404-error-with-claude-but-i-am-not-using-it-i.html) |
 | **Make.com** | [WhatsApp Business Coexistence error #3441034 – Colombia](cases/whatsapp-business-coexistence-error-3441034-colombia.html) | Error #3441034 means Meta's Embedded Signup modal is defaulting to the standard Cloud API migration flow instead of the multi-device coexistence handshake, which automatically b... | 🟠 `HIGH` | [**View Solution →**](cases/whatsapp-business-coexistence-error-3441034-colombia.html) |
 | **n8n** | [FTP node fails with "Class could not be found" on n8n Cloud 1.123.106, even a freshly added node](cases/ftp-node-fails-with-class-could-not-be-found-on-n8n-cloud-1-123-1.html) | That specific error points to a dynamic node registry failure in the 1.123.106 Cloud build, where the compiled export for `n8n-nodes-base.ftp` is either missing from the bundle ... | 🔴 `CRITICAL` | [**View Solution →**](cases/ftp-node-fails-with-class-could-not-be-found-on-n8n-cloud-1-123-1.html) |
 | **Make.com** | [WhatsApp Business Cloud stuck on “Creating a connection…”](cases/whatsapp-business-cloud-stuck-on-creating-a-connection.html) | This hang happens when Meta's Embedded Signup script (`connect[.]facebook[.]net`) gets blocked before the OAuth modal can initialize. Even on clean browser profiles, Edge Tracki... | 🔴 `CRITICAL` | [**View Solution →**](cases/whatsapp-business-cloud-stuck-on-creating-a-connection.html) |
