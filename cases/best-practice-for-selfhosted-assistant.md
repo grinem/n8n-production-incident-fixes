@@ -19,7 +19,7 @@ slug: "best-practice-for-selfhosted-assistant"
 ## Incident Metadata
 - **Platform / Ecosystem**: `n8n`
 - **Incident Severity**: `CRITICAL`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-12-09T18:01:17.530755`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
