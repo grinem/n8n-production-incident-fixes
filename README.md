@@ -1,7 +1,7 @@
 # 🛠️ n8n & Low-Code Production Incident Fixes (Live Knowledge Base)
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Showcase-brightgreen?style=flat-square&logo=github)](https://grinem.github.io/n8n-production-incident-fixes/)
-[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-229%20Verified-blue?style=flat-square)](cases/)
+[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-230%20Verified-blue?style=flat-square)](cases/)
 [![Emergency SLA](https://img.shields.io/badge/Incident%20SLA-%3C%206%20Hours-orange?style=flat-square)](https://hooktriage.com/#triage)
 [![Async Triage](https://img.shields.io/badge/Async%20Triage-Zero%20Calls-success?style=flat-square)](https://hooktriage.com/#triage)
 
@@ -38,10 +38,11 @@ All incident post-mortems in this repository are autonomously generated and sync
 
 ---
 
-## 📚 Documented Production Incidents (229)
+## 📚 Documented Production Incidents (230)
 
 | Ecosystem | Incident Case Study | Root Cause Snapshot | Severity | Solution Link |
 |:----------|:--------------------|:--------------------|:--------:|:-------------:|
+| **n8n** | [FTP node fails with "Class could not be found" on n8n Cloud 1.123.106, even a freshly added node](cases/ftp-node-fails-with-class-could-not-be-found-on-n8n-cloud-1-123-1.md) | That specific error points to a dynamic node registry failure in the 1.123.106 Cloud build, where the compiled export for `n8n-nodes-base.ftp` is either missing from the bundle ... | 🔴 `CRITICAL` | [**Solution**](cases/ftp-node-fails-with-class-could-not-be-found-on-n8n-cloud-1-123-1.md) |
 | **Make.com** | [WhatsApp Business Cloud stuck on “Creating a connection…”](cases/whatsapp-business-cloud-stuck-on-creating-a-connection.md) | This hang happens when Meta's Embedded Signup script (`connect[.]facebook[.]net`) gets blocked before the OAuth modal can initialize. Even on clean browser profiles, Edge Tracki... | 🔴 `CRITICAL` | [**Solution**](cases/whatsapp-business-cloud-stuck-on-creating-a-connection.md) |
 | **n8n** | [Best Practice for selfhosted Assistant](cases/best-practice-for-selfhosted-assistant.md) | The default assistant configuration in n8n dumps unbounded conversation history into the payload on every turn unless an explicit memory constraint is attached. Connect a Window... | 🔴 `CRITICAL` | [**Solution**](cases/best-practice-for-selfhosted-assistant.md) |
 | **n8n** | [How are you handling duplicate webhook deliveries in production? (Stripe / Telegram / form retries creating double records)](cases/how-are-you-handling-duplicate-webhook-deliveries-in-production-s.md) | Answering immediately with a 200 OK via a Respond to Webhook node before executing business logic is standard practice, as providers like Stripe will aggressively retry after 10... | 🟡 `MEDIUM` | [**Solution**](cases/how-are-you-handling-duplicate-webhook-deliveries-in-production-s.md) |

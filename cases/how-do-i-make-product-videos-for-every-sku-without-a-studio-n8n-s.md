@@ -19,7 +19,7 @@ slug: "how-do-i-make-product-videos-for-every-sku-without-a-studio-n8n-s"
 ## Incident Metadata
 - **Platform / Ecosystem**: `n8n`
 - **Incident Severity**: `HIGH`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-12-09T10:21:34.837379`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 

@@ -13,9 +13,9 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 
 ### 📊 Real-Time Operations Telemetry
-- **Total Production Incidents Documented**: `229`
+- **Total Production Incidents Documented**: `230`
 - **Active Incident Resolvers**: Automated Production Radar + Lead SRE Engineer
-- **Breakdown by Platform**: **n8n**: 129 | **Make.com**: 41 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3 | **Zapier**: 1
+- **Breakdown by Platform**: **n8n**: 130 | **Make.com**: 41 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3 | **Zapier**: 1
 - **Average Diagnosis & Root-Cause Pinpoint**: `< 15 Minutes`
 
 ---
@@ -24,6 +24,7 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 | Ecosystem | Incident Summary | Root Cause Snapshot | Severity | Resolution Guide |
 |:----------|:-----------------|:--------------------|:--------:|:----------------:|
+| **n8n** | [FTP node fails with "Class could not be found" on n8n Cloud 1.123.106, even a freshly added node](cases/ftp-node-fails-with-class-could-not-be-found-on-n8n-cloud-1-123-1.html) | That specific error points to a dynamic node registry failure in the 1.123.106 Cloud build, where the compiled export for `n8n-nodes-base.ftp` is either missing from the bundle ... | 🔴 `CRITICAL` | [**View Solution →**](cases/ftp-node-fails-with-class-could-not-be-found-on-n8n-cloud-1-123-1.html) |
 | **Make.com** | [WhatsApp Business Cloud stuck on “Creating a connection…”](cases/whatsapp-business-cloud-stuck-on-creating-a-connection.html) | This hang happens when Meta's Embedded Signup script (`connect[.]facebook[.]net`) gets blocked before the OAuth modal can initialize. Even on clean browser profiles, Edge Tracki... | 🔴 `CRITICAL` | [**View Solution →**](cases/whatsapp-business-cloud-stuck-on-creating-a-connection.html) |
 | **n8n** | [Best Practice for selfhosted Assistant](cases/best-practice-for-selfhosted-assistant.html) | The default assistant configuration in n8n dumps unbounded conversation history into the payload on every turn unless an explicit memory constraint is attached. Connect a Window... | 🔴 `CRITICAL` | [**View Solution →**](cases/best-practice-for-selfhosted-assistant.html) |
 | **n8n** | [How are you handling duplicate webhook deliveries in production? (Stripe / Telegram / form retries creating double records)](cases/how-are-you-handling-duplicate-webhook-deliveries-in-production-s.html) | Answering immediately with a 200 OK via a Respond to Webhook node before executing business logic is standard practice, as providers like Stripe will aggressively retry after 10... | 🟡 `MEDIUM` | [**View Solution →**](cases/how-are-you-handling-duplicate-webhook-deliveries-in-production-s.html) |
