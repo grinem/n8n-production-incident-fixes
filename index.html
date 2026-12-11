@@ -488,10 +488,6 @@
         <nav class="hidden lg:flex items-center gap-5 text-xs font-medium ht-text-muted">
           <a href="#featured-kits" class="hover:text-blue-600 transition">Browse Kits</a>
           <a href="#live-hub" class="hover:text-blue-600 transition">MCP Architecture</a>
-          <a href="/bounties" class="inline-flex items-center gap-1.5 hover:text-blue-600 transition">
-            <span>Fix Library</span>
-            <span class="px-1.5 py-0.5 text-[10px] font-bold rounded-full bg-blue-600 text-white">NEW</span>
-          </a>
           <a href="#case-studies" class="hover:text-blue-600 transition">Post-Mortems (229)</a>
           <a href="https://www.agensi.io/r/HOOKTRIAGE?to=/creators/hooktriage&utm_source=hooktriage_nav" target="_blank" rel="noopener" class="hover:text-blue-600 transition">Agensi Store</a>
         </nav>
@@ -501,10 +497,10 @@
         <button id="htThemeBtn" onclick="window.toggleHtTheme()" class="ht-theme-btn ht-surface-subtle inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border border-[#212629] text-xs font-medium cursor-pointer hover:opacity-85 transition" title="Switch Light / Dark Mode" class="ht-surface-subtle inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border border-[#212629] text-xs font-medium cursor-pointer hover:opacity-85 transition">
           &#9728;&#65039; <span class="hidden md:inline text-[11px]">Light</span>
         </button>
-        <button onclick="window.openKitModal()" class="inline-flex items-center gap-1.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold px-3.5 py-2 transition cursor-pointer shadow-sm">
+        <a href="https://www.agensi.io/r/HOOKTRIAGE?to=/skills/hooktriage-n8n-production-hardening-kit&utm_source=hooktriage_nav" target="_blank" rel="noopener noreferrer" onclick="window.trackAgensiClick('agensi_click_19')" class="inline-flex items-center gap-1.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold px-3.5 py-2 transition cursor-pointer shadow-sm no-underline">
           <span>Hardening Kit</span>
-          <span class="px-1.5 py-0.5 rounded-md bg-white/20 text-[11px] font-bold">$19</span>
-        </button>
+          <span class="px-1.5 py-0.5 rounded-md bg-white/20 text-[11px] font-bold">$9</span>
+        </a>
         <button onclick="window.openTriageModal()" class="hidden sm:inline-flex items-center gap-1.5 rounded-xl bg-[#0f172a] hover:bg-[#1e293b] text-white text-xs font-semibold px-3.5 py-2 transition cursor-pointer border border-slate-700">
           <span>Async Triage</span>
           <span>&rarr;</span>
@@ -557,6 +553,16 @@
         <p class="ht-text-muted text-sm sm:text-base leading-relaxed">
           Audit exported <strong class="ht-text-main">n8n JSON workflows</strong> locally in 1 second, or drop in battle-tested <strong class="ht-text-main">Shopify, Stripe &amp; AI Agent hardening blueprints</strong> with instant Card &amp; Apple Pay checkout via Agensi.
         </p>
+        <div id="heroPrimaryCtas" class="mt-6 flex flex-wrap items-center justify-center gap-3">
+          <a href="https://www.agensi.io/r/HOOKTRIAGE?to=/skills/hooktriage-n8n-production-hardening-kit&utm_source=hooktriage_hero" target="_blank" rel="noopener noreferrer" onclick="window.trackAgensiClick('agensi_click_19')" class="inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm transition cursor-pointer shadow-lg no-underline">
+            <span>Get Hardening Kit &mdash; <span class="line-through opacity-75 font-normal">$19</span> $9 Launch (Card / Apple Pay)</span>
+            <span>&rarr;</span>
+          </a>
+          <a href="https://www.agensi.io/r/HOOKTRIAGE?to=/skills/hooktriage-n8n-pro-pack-1-workflow-production-audit&utm_source=hooktriage_hero" target="_blank" rel="noopener noreferrer" onclick="window.trackAgensiClick('agensi_click_49')" class="inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-sm transition cursor-pointer shadow no-underline border border-slate-700">
+            <span>Pro Pack + 1-Workflow Audit ($49)</span>
+            <span>&rarr;</span>
+          </a>
+        </div>
         <div class="ht-credibility-box mt-5 mx-auto inline-flex max-w-full flex-col items-center gap-1.5 rounded-2xl border border-[#212629] bg-[#141517]/90 px-5 py-3 text-xs text-[#a1a4a5] shadow-sm">
           <div class="ht-cred-green font-semibold text-[#00d294]">&#10003; Upstream Engineering Credibility</div>
           <p>
@@ -570,7 +576,7 @@
       <div class="relative max-w-5xl mx-auto py-4">
         <!-- Top Featured Pill (12 o'clock) -->
         <div class="flex justify-center mb-6 relative z-10">
-          <div id="htSpoke0" onclick="window.openKitModal()" class="ht-spoke-card ht-spoke-active ht-surface cursor-pointer rounded-full px-5 py-3 border-2 border-amber-400/80 max-w-md w-full flex items-center justify-between gap-3 relative">
+          <div id="htSpoke0" onclick="window.trackAgensiClick('agensi_click_19');window.open('https://www.agensi.io/r/HOOKTRIAGE?to=/skills/hooktriage-n8n-production-hardening-kit&utm_source=hooktriage_hub','_blank','noopener')" class="ht-spoke-card ht-spoke-active ht-surface cursor-pointer rounded-full px-5 py-3 border-2 border-amber-400/80 max-w-md w-full flex items-center justify-between gap-3 relative">
             <span class="absolute -top-3 left-1/2 -translate-x-1/2 px-2.5 py-0.5 rounded-full bg-amber-500 text-white text-[10px] font-extrabold uppercase tracking-wider shadow">
               &#127942; Blueprint Kit of the Month
             </span>
@@ -582,7 +588,7 @@
                 <div class="ht-spoke-status text-[11px] font-semibold text-blue-600 dark:text-[#00d294]">&#10003; Loaded into your n8n production instance</div>
               </div>
             </div>
-            <span class="px-3 py-1 rounded-full bg-blue-600 text-white font-bold text-xs shrink-0 shadow-sm">$19</span>
+            <span class="px-3 py-1 rounded-full bg-blue-600 text-white font-bold text-xs shrink-0 shadow-sm">$9</span>
           </div>
         </div>
 
@@ -590,7 +596,7 @@
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-center relative z-10">
           <!-- Left Spokes -->
           <div class="space-y-4">
-            <div id="htSpoke1" onclick="window.openKitModal()" class="ht-spoke-card ht-surface cursor-pointer rounded-full px-4 py-3 border border-[#212629] flex items-center justify-between gap-3">
+            <div id="htSpoke1" onclick="window.trackAgensiClick('agensi_click_19');window.open('https://www.agensi.io/r/HOOKTRIAGE?to=/skills/hooktriage-n8n-production-hardening-kit&utm_source=hooktriage_hub','_blank','noopener')" class="ht-spoke-card ht-surface cursor-pointer rounded-full px-4 py-3 border border-[#212629] flex items-center justify-between gap-3">
               <div class="flex items-center gap-3 min-w-0">
                 <div class="w-8 h-8 rounded-full bg-emerald-500/15 text-emerald-600 flex items-center justify-center shrink-0 font-bold text-xs">ACK</div>
                 <div class="min-w-0">
@@ -599,10 +605,10 @@
                   <div class="ht-spoke-status text-[11px] font-semibold text-blue-600 dark:text-[#00d294]">&#10003; Auditing Shopify Webhook (&lt;5s ACK)...</div>
                 </div>
               </div>
-              <span class="px-2.5 py-1 rounded-full bg-blue-600 text-white font-bold text-xs shrink-0">$19</span>
+              <span class="px-2.5 py-1 rounded-full bg-blue-600 text-white font-bold text-xs shrink-0">$9</span>
             </div>
 
-            <div id="htSpoke2" onclick="window.openKitModal()" class="ht-spoke-card ht-surface cursor-pointer rounded-full px-4 py-3 border border-[#212629] flex items-center justify-between gap-3">
+            <div id="htSpoke2" onclick="window.trackAgensiClick('agensi_click_19');window.open('https://www.agensi.io/r/HOOKTRIAGE?to=/skills/hooktriage-n8n-production-hardening-kit&utm_source=hooktriage_hub','_blank','noopener')" class="ht-spoke-card ht-surface cursor-pointer rounded-full px-4 py-3 border border-[#212629] flex items-center justify-between gap-3">
               <div class="flex items-center gap-3 min-w-0">
                 <div class="w-8 h-8 rounded-full bg-indigo-500/15 text-indigo-600 flex items-center justify-center shrink-0 font-bold text-xs">300s</div>
                 <div class="min-w-0">
@@ -611,7 +617,7 @@
                   <div class="ht-spoke-status text-[11px] font-semibold text-blue-600 dark:text-[#00d294]">&#10003; Verifying Stripe HMAC-SHA256 signature...</div>
                 </div>
               </div>
-              <span class="px-2.5 py-1 rounded-full bg-blue-600 text-white font-bold text-xs shrink-0">$19</span>
+              <span class="px-2.5 py-1 rounded-full bg-blue-600 text-white font-bold text-xs shrink-0">$9</span>
             </div>
           </div>
 
@@ -637,7 +643,7 @@
 
           <!-- Right Spokes -->
           <div class="space-y-4">
-            <div id="htSpoke3" onclick="window.openKitModal()" class="ht-spoke-card ht-surface cursor-pointer rounded-full px-4 py-3 border border-[#212629] flex items-center justify-between gap-3">
+            <div id="htSpoke3" onclick="window.trackAgensiClick('agensi_click_19');window.open('https://www.agensi.io/r/HOOKTRIAGE?to=/skills/hooktriage-n8n-production-hardening-kit&utm_source=hooktriage_hub','_blank','noopener')" class="ht-spoke-card ht-surface cursor-pointer rounded-full px-4 py-3 border border-[#212629] flex items-center justify-between gap-3">
               <div class="flex items-center gap-3 min-w-0">
                 <div class="w-8 h-8 rounded-full bg-purple-500/15 text-purple-600 flex items-center justify-center shrink-0 font-bold text-xs">AI</div>
                 <div class="min-w-0">
@@ -646,7 +652,7 @@
                   <div class="ht-spoke-status text-[11px] font-semibold text-blue-600 dark:text-[#00d294]">&#10003; Guarding AI Agent JSON output schema...</div>
                 </div>
               </div>
-              <span class="px-2.5 py-1 rounded-full bg-blue-600 text-white font-bold text-xs shrink-0">$19</span>
+              <span class="px-2.5 py-1 rounded-full bg-blue-600 text-white font-bold text-xs shrink-0">$9</span>
             </div>
 
             <a id="htSpoke4" href="https://www.agensi.io/r/HOOKTRIAGE?to=/skills/hooktriage-n8n-webhook-silent-failure-auditor&utm_source=hooktriage_hub" target="_blank" rel="noopener" onclick="window.trackAgensiClick('agensi_click_free')" class="ht-spoke-card ht-surface cursor-pointer rounded-full px-4 py-3 border border-[#212629] flex items-center justify-between gap-3 no-underline">
@@ -665,7 +671,7 @@
 
         <!-- Bottom Spoke (6 o'clock) -->
         <div class="flex justify-center mt-6 relative z-10">
-          <a id="htSpoke5" href="https://www.agensi.io/skills/hooktriage-n8n-pro-pack-1-workflow-production-audit" target="_blank" rel="noopener" onclick="window.trackAgensiClick('agensi_click_49')" class="ht-spoke-card ht-surface cursor-pointer rounded-full px-5 py-3 border border-[#212629] max-w-md w-full flex items-center justify-between gap-3 no-underline">
+          <a id="htSpoke5" href="https://www.agensi.io/r/HOOKTRIAGE?to=/skills/hooktriage-n8n-pro-pack-1-workflow-production-audit&utm_source=hooktriage_cta" target="_blank" rel="noopener" onclick="window.trackAgensiClick('agensi_click_49')" class="ht-spoke-card ht-surface cursor-pointer rounded-full px-5 py-3 border border-[#212629] max-w-md w-full flex items-center justify-between gap-3 no-underline">
             <div class="flex items-center gap-3 min-w-0">
               <div class="w-8 h-8 rounded-full bg-amber-500/15 text-amber-600 flex items-center justify-center shrink-0 font-bold text-xs">PRO</div>
               <div class="min-w-0">
@@ -750,7 +756,7 @@
               </div>
               <div class="flex items-center gap-1.5 shrink-0">
                 <span title="Security Scanned" class="text-emerald-500 text-sm">&#10004;</span>
-                <span class="px-2.5 py-0.5 rounded-full bg-blue-600 text-white font-bold text-xs">$19</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-blue-600 text-white font-bold text-xs"><span class="line-through opacity-75 mr-1">$19</span>$9</span>
               </div>
             </div>
             <p class="text-xs ht-text-muted leading-relaxed mb-4">
@@ -764,7 +770,7 @@
               <span>&#9889; 60s Import</span>
             </div>
             <a href="https://www.agensi.io/r/HOOKTRIAGE?to=/skills/hooktriage-n8n-production-hardening-kit&utm_source=hooktriage_card2" target="_blank" rel="noopener noreferrer" onclick="window.trackAgensiClick('agensi_click_19')" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs cursor-pointer transition shadow no-underline">
-              <span>Buy Hardening Kit &mdash; $19 (Card / Apple Pay)</span>
+              <span>Buy Hardening Kit &mdash; $9 Launch (Card / Apple Pay)</span>
               <span>&rarr;</span>
             </a>
           </div>
@@ -799,7 +805,7 @@
               <span>Card / Apple Pay</span>
             </div>
             <div class="grid grid-cols-2 gap-2">
-              <a href="https://www.agensi.io/skills/hooktriage-n8n-pro-pack-1-workflow-production-audit" target="_blank" rel="noopener" onclick="window.trackAgensiClick('agensi_click_49')" class="inline-flex items-center justify-center px-3 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-xs text-center transition no-underline">
+              <a href="https://www.agensi.io/r/HOOKTRIAGE?to=/skills/hooktriage-n8n-pro-pack-1-workflow-production-audit&utm_source=hooktriage_cta" target="_blank" rel="noopener" onclick="window.trackAgensiClick('agensi_click_49')" class="inline-flex items-center justify-center px-3 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-xs text-center transition no-underline">
                 Get Pro Pack ($49) &rarr;
               </a>
               <a href="mailto:ops@hooktriage.com?subject=Turnkey%20PR%20Audit%20(%24199)" onclick="window.trackAgensiClick('turnkey_pr_199_mailto')" class="ht-surface-subtle inline-flex items-center justify-center px-3 py-2 rounded-xl border border-[#212629] font-semibold text-xs text-center transition no-underline">
@@ -5969,20 +5975,26 @@
         </div>
         
       </div>
+      <div id="loadMoreWrap" class="mt-8 text-center">
+        <button id="loadMoreCasesBtn" type="button" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl border border-[#212629] ht-surface hover:border-blue-600 text-xs font-semibold ht-text-main cursor-pointer transition shadow-sm">
+          <span>Show More Post-Mortems</span>
+          <span id="loadMoreCount" class="px-2 py-0.5 rounded-full bg-blue-600/15 text-blue-600 font-mono text-[11px]"></span>
+        </button>
+      </div>
     </section>
 
     <!-- Footer Support CTA -->
     <section class="mt-16 rounded-3xl ht-surface border border-[#212629] p-8 sm:p-12 text-center">
       <h2 class="text-2xl sm:text-3xl font-bold tracking-tight ht-text-main mb-3">Facing an Active Production Outage Right Now?</h2>
       <p class="ht-text-muted max-w-2xl mx-auto mb-7 text-sm sm:text-base leading-relaxed">
-        Don't let broken webhook deadlocks, OAuth expiry loops, or database constraint failures stall your business operations. Get the 4-workflow $19 Hardening Kit or the $49 Pro Pack + 1-Workflow Production Audit.
+        Don't let broken webhook deadlocks, OAuth expiry loops, or database constraint failures stall your business operations. Get the 4-workflow $9 launch Hardening Kit (regularly $19) or the $49 Pro Pack + 1-Workflow Production Audit.
       </p>
       <div class="flex flex-wrap items-center justify-center gap-3">
-        <button onclick="window.openKitModal()" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm transition cursor-pointer shadow">
-          <span>Download n8n Hardening Kit ($19)</span>
+        <a href="https://www.agensi.io/r/HOOKTRIAGE?to=/skills/hooktriage-n8n-production-hardening-kit&utm_source=hooktriage_footer_cta" target="_blank" rel="noopener noreferrer" onclick="window.trackAgensiClick('agensi_click_19')" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm transition cursor-pointer shadow no-underline">
+          <span>Get n8n Hardening Kit ($9 Launch &middot; Card / Apple Pay)</span>
           <span>&rarr;</span>
-        </button>
-        <a href="https://www.agensi.io/skills/hooktriage-n8n-pro-pack-1-workflow-production-audit" target="_blank" rel="noopener" onclick="window.trackAgensiClick('agensi_click_49')" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-sm transition cursor-pointer no-underline">
+        </a>
+        <a href="https://www.agensi.io/r/HOOKTRIAGE?to=/skills/hooktriage-n8n-pro-pack-1-workflow-production-audit&utm_source=hooktriage_cta" target="_blank" rel="noopener" onclick="window.trackAgensiClick('agensi_click_49')" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-sm transition cursor-pointer no-underline">
           <span>Get Pro Pack + 1-Workflow Audit ($49)</span>
           <span>&rarr;</span>
         </a>
@@ -6000,15 +6012,13 @@
     <a href="https://github.com/grinem/hooktriage" class="ht-text-muted hover:underline underline-offset-4">CLI &amp; MCP Server</a>
     <span>&bull;</span>
     <a href="https://github.com/grinem/n8n-ai-watchdog" class="ht-text-muted hover:underline underline-offset-4">Watchdog (MIT)</a>
-    <span>&bull;</span>
-    <a href="/bounties" class="ht-text-muted hover:underline underline-offset-4">Fix Library</a>
   </footer>
 
   <script>
     // Out-of-the-Box 3-Second Live Hub-and-Spoke Cycling Animation (agensi.io/mcp style)
     (function() {
       const cycleItems = [
-        { id: 'htSpoke0', label: 'Using n8n Production Hardening Kit ($19)' },
+        { id: 'htSpoke0', label: 'Using n8n Production Hardening Kit ($9 Launch)' },
         { id: 'htSpoke1', label: 'Auditing Shopify Webhook (<5s ACK Guard)...' },
         { id: 'htSpoke2', label: 'Verifying Stripe 300s HMAC-SHA256...' },
         { id: 'htSpoke3', label: 'Guarding AI Agent JSON Output & DLQ...' },
@@ -6036,19 +6046,44 @@
     const cards = document.querySelectorAll('.incident-card');
 
     let activeFilter = 'all';
+    let visibleLimit = 6;
+    const loadMoreWrap = document.getElementById('loadMoreWrap');
+    const loadMoreBtn = document.getElementById('loadMoreCasesBtn');
+    const loadMoreCount = document.getElementById('loadMoreCount');
 
     function updateVisibility() {
       const q = searchInput.value.toLowerCase().trim();
+      const matched = [];
       cards.forEach(card => {
         const eco = card.getAttribute('data-eco');
         const text = card.innerText.toLowerCase();
         const matchesFilter = activeFilter === 'all' || eco === activeFilter;
         const matchesSearch = !q || text.includes(q);
         if (matchesFilter && matchesSearch) {
-          card.style.display = 'flex';
+          matched.push(card);
         } else {
           card.style.display = 'none';
         }
+      });
+      const limit = q ? matched.length : visibleLimit;
+      matched.forEach((card, i) => {
+        card.style.display = i < limit ? 'flex' : 'none';
+      });
+      const remaining = matched.length - Math.min(limit, matched.length);
+      if (loadMoreWrap && loadMoreCount) {
+        if (remaining > 0) {
+          loadMoreWrap.style.display = 'block';
+          loadMoreCount.textContent = '+' + remaining + ' more';
+        } else {
+          loadMoreWrap.style.display = 'none';
+        }
+      }
+    }
+
+    if (loadMoreBtn) {
+      loadMoreBtn.addEventListener('click', () => {
+        visibleLimit += 12;
+        updateVisibility();
       });
     }
 
@@ -6061,19 +6096,19 @@
         btn.classList.add('bg-white', 'text-black', 'border-white');
         btn.classList.remove('bg-[#141517]', 'text-[#a1a4a5]', 'border-[#212629]');
         activeFilter = btn.getAttribute('data-filter');
+        visibleLimit = 6;
         updateVisibility();
       });
     });
 
     searchInput.addEventListener('input', updateVisibility);
+    updateVisibility();
     // Auto-open Hardening Kit modal when visiting /kit or ?kit=1
     (function() {
       var p = window.location.pathname || '';
       var qs = window.location.search || '';
       if (p === '/kit' || p === '/kit/' || qs.indexOf('kit=1') !== -1) {
-        if (typeof window.openKitModal === 'function') {
-          setTimeout(function() { window.openKitModal(); }, 120);
-        }
+        window.location.href = "https://www.agensi.io/r/HOOKTRIAGE?to=/skills/hooktriage-n8n-production-hardening-kit&utm_source=hooktriage_kit_path";
       }
     })();
 
@@ -6143,7 +6178,7 @@
 
       <!-- 1-Click Card / Apple Pay Checkout (Agensi) -->
       <div>
-        <a id="trCardBtn" href="https://www.agensi.io/skills/hooktriage-n8n-pro-pack-1-workflow-production-audit" target="_blank" rel="noopener noreferrer" onclick="window.trackAgensiClick('agensi_click_49')" class="flex items-center justify-center gap-2 w-full rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-4 text-sm transition cursor-pointer shadow-lg">
+        <a id="trCardBtn" href="https://www.agensi.io/r/HOOKTRIAGE?to=/skills/hooktriage-n8n-pro-pack-1-workflow-production-audit&utm_source=hooktriage_cta" target="_blank" rel="noopener noreferrer" onclick="window.trackAgensiClick('agensi_click_49')" class="flex items-center justify-center gap-2 w-full rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-4 text-sm transition cursor-pointer shadow-lg">
           <span>Pay with Visa / Mastercard / Apple Pay (<span id="trUsdAmount">$49</span>) &rarr;</span>
         </a>
         <p id="trCardSub" class="text-[11px] text-center text-[#878d8f] mt-1.5">Pro Pack (8 Workflows) + 1-Workflow Production Audit &mdash; Card / Apple Pay via Agensi.</p>
@@ -6434,7 +6469,7 @@ window.trackAgensiClick = function(offer) {
         if (cardSubEl) cardSubEl.innerText = "Direct Turnkey PR invoice & kickoff via ops@hooktriage.com.";
       } else {
         if (cardBtnEl) {
-          cardBtnEl.href = "https://www.agensi.io/skills/hooktriage-n8n-pro-pack-1-workflow-production-audit";
+          cardBtnEl.href = "https://www.agensi.io/r/HOOKTRIAGE?to=/skills/hooktriage-n8n-pro-pack-1-workflow-production-audit&utm_source=hooktriage_modal";
           cardBtnEl.setAttribute("target", "_blank");
           cardBtnEl.onclick = function() { window.trackAgensiClick("agensi_click_49"); };
         }

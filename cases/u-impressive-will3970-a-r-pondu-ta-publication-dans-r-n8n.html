@@ -335,10 +335,10 @@
         <button onclick="window.toggleHtTheme()" title="Switch Light / Dark Mode" class="ht-theme-btn ht-surface-subtle inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border border-[#212629] text-xs font-medium cursor-pointer hover:opacity-85 transition">
           &#9728;&#65039; <span class="hidden md:inline text-[11px]">Light</span>
         </button>
-        <button onclick="window.openKitModal()" class="inline-flex items-center gap-1.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold px-3 py-2 transition cursor-pointer shadow-sm">
+        <a href="https://www.agensi.io/r/HOOKTRIAGE?to=/skills/hooktriage-n8n-production-hardening-kit&utm_source=hooktriage_case_nav" target="_blank" rel="noopener noreferrer" onclick="window.trackAgensiClick('agensi_click_19')" class="inline-flex items-center gap-1.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold px-3 py-2 transition cursor-pointer shadow-sm no-underline">
           <span>Hardening Kit</span>
-          <span class="px-1.5 py-0.5 rounded bg-white/20 text-[10px] font-bold">$19</span>
-        </button>
+          <span class="px-1.5 py-0.5 rounded bg-white/20 text-[10px] font-bold">$9</span>
+        </a>
         <button onclick="window.openTriageModal()" class="hidden sm:inline-flex items-center gap-1.5 rounded-xl bg-[#0f172a] hover:bg-[#1e293b] text-white text-xs font-semibold px-3 py-2 transition cursor-pointer">
           <span class="h-1.5 w-1.5 rounded-full bg-[#00d294]"></span>
           <span>Async Triage</span>
@@ -435,7 +435,7 @@
           <span class="h-1.5 w-1.5 rounded-full bg-amber-400"></span>
           <span>Ready-to-Use Production Patch &amp; Fix Artefact</span>
         </span>
-        <span class="text-xs text-amber-400 font-mono font-medium">&#128274; Locked Artefact &bull; $19 Instant Unlock</span>
+        <span class="text-xs text-amber-400 font-mono font-medium">&#128274; Locked Artefact &bull; $9 Launch Unlock</span>
       </div>
       <h3 class="text-xl sm:text-2xl font-semibold tracking-tight text-[#f0f0f0] mb-2">
         Unlock the Verified Drop-In Fix &amp; Production Hardening Kit
@@ -467,7 +467,7 @@
       <!-- Direct CTA: Card / Apple Pay ($19) -->
       <div class="space-y-2.5">
         <a href="https://api.hooktriage.com/go/hardening-kit-19?src=case_card&amp;case=u-impressive-will3970-a-r-pondu-ta-publication-dans-r-n8n" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 w-full rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3.5 px-5 text-sm transition cursor-pointer shadow-lg no-underline">
-          <span>Import 4 Production-Ready n8n .json Guards &mdash; $19 (Card / Apple Pay) &rarr;</span>
+          <span>Import 4 Production-Ready n8n .json Guards &mdash; $9 Launch (Card / Apple Pay) &rarr;</span>
         </a>
         <button type="button" onclick="window.openKitModal()" class="ht-crypto-btn hidden flex items-center justify-center gap-2 w-full rounded-2xl bg-[#191b1e] hover:bg-[#212629] border border-[#293034] text-[#f0f0f0] font-medium py-3 px-5 text-sm transition cursor-pointer" style="display:none" aria-hidden="true">
           <span>Or Unlock via Crypto &mdash; $19 (USDT BEP20 / 150+ Coins) &rarr;</span>
@@ -651,7 +651,7 @@
 
       <!-- 1-Click Card / Apple Pay Checkout (Agensi) -->
       <div>
-        <a id="trCardBtn" href="https://www.agensi.io/skills/hooktriage-n8n-pro-pack-1-workflow-production-audit" target="_blank" rel="noopener noreferrer" onclick="window.trackAgensiClick('agensi_click_49')" class="flex items-center justify-center gap-2 w-full rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-4 text-sm transition cursor-pointer shadow-lg">
+        <a id="trCardBtn" href="https://www.agensi.io/r/HOOKTRIAGE?to=/skills/hooktriage-n8n-pro-pack-1-workflow-production-audit&utm_source=hooktriage_cta" target="_blank" rel="noopener noreferrer" onclick="window.trackAgensiClick('agensi_click_49')" class="flex items-center justify-center gap-2 w-full rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-4 text-sm transition cursor-pointer shadow-lg">
           <span>Pay with Visa / Mastercard / Apple Pay (<span id="trUsdAmount">$49</span>) &rarr;</span>
         </a>
         <p id="trCardSub" class="text-[11px] text-center text-[#878d8f] mt-1.5">Pro Pack (8 Workflows) + 1-Workflow Production Audit &mdash; Card / Apple Pay via Agensi.</p>
@@ -942,7 +942,7 @@ window.trackAgensiClick = function(offer) {
         if (cardSubEl) cardSubEl.innerText = "Direct Turnkey PR invoice & kickoff via ops@hooktriage.com.";
       } else {
         if (cardBtnEl) {
-          cardBtnEl.href = "https://www.agensi.io/skills/hooktriage-n8n-pro-pack-1-workflow-production-audit";
+          cardBtnEl.href = "https://www.agensi.io/r/HOOKTRIAGE?to=/skills/hooktriage-n8n-pro-pack-1-workflow-production-audit&utm_source=hooktriage_modal";
           cardBtnEl.setAttribute("target", "_blank");
           cardBtnEl.onclick = function() { window.trackAgensiClick("agensi_click_49"); };
         }
