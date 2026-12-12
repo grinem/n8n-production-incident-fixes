@@ -1,7 +1,7 @@
 # 🛠️ n8n & Low-Code Production Incident Fixes (Live Knowledge Base)
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Showcase-brightgreen?style=flat-square&logo=github)](https://grinem.github.io/n8n-production-incident-fixes/)
-[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-232%20Verified-blue?style=flat-square)](cases/)
+[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-233%20Verified-blue?style=flat-square)](cases/)
 [![Emergency SLA](https://img.shields.io/badge/Incident%20SLA-%3C%206%20Hours-orange?style=flat-square)](https://hooktriage.com/#triage)
 [![Async Triage](https://img.shields.io/badge/Async%20Triage-Zero%20Calls-success?style=flat-square)](https://hooktriage.com/#triage)
 
@@ -38,10 +38,11 @@ All incident post-mortems in this repository are autonomously generated and sync
 
 ---
 
-## 📚 Documented Production Incidents (232)
+## 📚 Documented Production Incidents (233)
 
 | Ecosystem | Incident Case Study | Root Cause Snapshot | Severity | Solution Link |
 |:----------|:--------------------|:--------------------|:--------:|:-------------:|
+| **n8n** | [HTTP Request Node Help](cases/http-request-node-help.md) | Prospeo’s Search Person endpoint strictly validates both the structure of the filter object and the format of the domain. The `Error 400: Invalid filters` response occurs if the... | 🟠 `HIGH` | [**Solution**](cases/http-request-node-help.md) |
 | **n8n** | [Keep running into a 404 error with claude but I am not using it in the automation. No matter what I try I can't build with the ai agent](cases/keep-running-into-a-404-error-with-claude-but-i-am-not-using-it-i.md) | That specific error comes directly from n8n's backend proxy service on Google Cloud Vertex AI, which powers the canvas "Build with AI" generator. The service is attempting to qu... | 🟠 `HIGH` | [**Solution**](cases/keep-running-into-a-404-error-with-claude-but-i-am-not-using-it-i.md) |
 | **Make.com** | [WhatsApp Business Coexistence error #3441034 – Colombia](cases/whatsapp-business-coexistence-error-3441034-colombia.md) | Error #3441034 means Meta's Embedded Signup modal is defaulting to the standard Cloud API migration flow instead of the multi-device coexistence handshake, which automatically b... | 🟠 `HIGH` | [**Solution**](cases/whatsapp-business-coexistence-error-3441034-colombia.md) |
 | **n8n** | [FTP node fails with "Class could not be found" on n8n Cloud 1.123.106, even a freshly added node](cases/ftp-node-fails-with-class-could-not-be-found-on-n8n-cloud-1-123-1.md) | That specific error points to a dynamic node registry failure in the 1.123.106 Cloud build, where the compiled export for `n8n-nodes-base.ftp` is either missing from the bundle ... | 🔴 `CRITICAL` | [**Solution**](cases/ftp-node-fails-with-class-could-not-be-found-on-n8n-cloud-1-123-1.md) |
