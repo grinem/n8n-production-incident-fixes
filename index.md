@@ -13,9 +13,9 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 
 ### 📊 Real-Time Operations Telemetry
-- **Total Production Incidents Documented**: `234`
+- **Total Production Incidents Documented**: `235`
 - **Active Incident Resolvers**: Automated Production Radar + Lead SRE Engineer
-- **Breakdown by Platform**: **n8n**: 133 | **Make.com**: 42 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3 | **Zapier**: 1
+- **Breakdown by Platform**: **n8n**: 134 | **Make.com**: 42 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3 | **Zapier**: 1
 - **Average Diagnosis & Root-Cause Pinpoint**: `< 15 Minutes`
 
 ---
@@ -24,6 +24,7 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 | Ecosystem | Incident Summary | Root Cause Snapshot | Severity | Resolution Guide |
 |:----------|:-----------------|:--------------------|:--------:|:----------------:|
+| **n8n** | [N8n webhook works in test mode but doesn’t trigger from my website](cases/n8n-webhook-works-in-test-mode-but-doesn-t-trigger-from-my-websit.html) | In n8n, a 404 on a POST request indicates either the workflow is currently toggled off (inactive) or the client is still targeting the ephemeral `/webhook-test/` endpoint instea... | 🟡 `MEDIUM` | [**View Solution →**](cases/n8n-webhook-works-in-test-mode-but-doesn-t-trigger-from-my-websit.html) |
 | **n8n** | [Queue mode on a single VPS for about 30 workflows: worth it or overkill](cases/queue-mode-on-a-single-vps-for-about-30-workflows-worth-it-or-ove.html) | The UI lag and webhook drops happen because the default n8n execution mode runs the webhook HTTP server, frontend, and workflow engine inside the exact same Node.js event loop. ... | 🟡 `MEDIUM` | [**View Solution →**](cases/queue-mode-on-a-single-vps-for-about-30-workflows-worth-it-or-ove.html) |
 | **n8n** | [HTTP Request Node Help](cases/http-request-node-help.html) | Prospeo’s Search Person endpoint strictly validates both the structure of the filter object and the format of the domain. The `Error 400: Invalid filters` response occurs if the... | 🟠 `HIGH` | [**View Solution →**](cases/http-request-node-help.html) |
 | **n8n** | [Keep running into a 404 error with claude but I am not using it in the automation. No matter what I try I can't build with the ai agent](cases/keep-running-into-a-404-error-with-claude-but-i-am-not-using-it-i.html) | That specific error comes directly from n8n's backend proxy service on Google Cloud Vertex AI, which powers the canvas "Build with AI" generator. The service is attempting to qu... | 🟠 `HIGH` | [**View Solution →**](cases/keep-running-into-a-404-error-with-claude-but-i-am-not-using-it-i.html) |

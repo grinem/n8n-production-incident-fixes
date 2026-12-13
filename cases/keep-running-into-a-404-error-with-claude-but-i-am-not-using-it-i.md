@@ -19,7 +19,7 @@ slug: "keep-running-into-a-404-error-with-claude-but-i-am-not-using-it-i"
 ## Incident Metadata
 - **Platform / Ecosystem**: `n8n`
 - **Incident Severity**: `HIGH`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-12-11T16:01:32.686987`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
