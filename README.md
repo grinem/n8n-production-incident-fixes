@@ -1,7 +1,7 @@
 # 🛠️ n8n & Low-Code Production Incident Fixes (Live Knowledge Base)
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Showcase-brightgreen?style=flat-square&logo=github)](https://grinem.github.io/n8n-production-incident-fixes/)
-[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-233%20Verified-blue?style=flat-square)](cases/)
+[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-234%20Verified-blue?style=flat-square)](cases/)
 [![Emergency SLA](https://img.shields.io/badge/Incident%20SLA-%3C%206%20Hours-orange?style=flat-square)](https://hooktriage.com/#triage)
 [![Async Triage](https://img.shields.io/badge/Async%20Triage-Zero%20Calls-success?style=flat-square)](https://hooktriage.com/#triage)
 
@@ -38,10 +38,11 @@ All incident post-mortems in this repository are autonomously generated and sync
 
 ---
 
-## 📚 Documented Production Incidents (233)
+## 📚 Documented Production Incidents (234)
 
 | Ecosystem | Incident Case Study | Root Cause Snapshot | Severity | Solution Link |
 |:----------|:--------------------|:--------------------|:--------:|:-------------:|
+| **n8n** | [Queue mode on a single VPS for about 30 workflows: worth it or overkill](cases/queue-mode-on-a-single-vps-for-about-30-workflows-worth-it-or-ove.md) | The UI lag and webhook drops happen because the default n8n execution mode runs the webhook HTTP server, frontend, and workflow engine inside the exact same Node.js event loop. ... | 🟡 `MEDIUM` | [**Solution**](cases/queue-mode-on-a-single-vps-for-about-30-workflows-worth-it-or-ove.md) |
 | **n8n** | [HTTP Request Node Help](cases/http-request-node-help.md) | Prospeo’s Search Person endpoint strictly validates both the structure of the filter object and the format of the domain. The `Error 400: Invalid filters` response occurs if the... | 🟠 `HIGH` | [**Solution**](cases/http-request-node-help.md) |
 | **n8n** | [Keep running into a 404 error with claude but I am not using it in the automation. No matter what I try I can't build with the ai agent](cases/keep-running-into-a-404-error-with-claude-but-i-am-not-using-it-i.md) | That specific error comes directly from n8n's backend proxy service on Google Cloud Vertex AI, which powers the canvas "Build with AI" generator. The service is attempting to qu... | 🟠 `HIGH` | [**Solution**](cases/keep-running-into-a-404-error-with-claude-but-i-am-not-using-it-i.md) |
 | **Make.com** | [WhatsApp Business Coexistence error #3441034 – Colombia](cases/whatsapp-business-coexistence-error-3441034-colombia.md) | Error #3441034 means Meta's Embedded Signup modal is defaulting to the standard Cloud API migration flow instead of the multi-device coexistence handshake, which automatically b... | 🟠 `HIGH` | [**Solution**](cases/whatsapp-business-coexistence-error-3441034-colombia.md) |
