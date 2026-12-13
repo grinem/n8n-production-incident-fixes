@@ -19,7 +19,7 @@ slug: "ftp-node-fails-with-class-could-not-be-found-on-n8n-cloud-1-123-1"
 ## Incident Metadata
 - **Platform / Ecosystem**: `n8n`
 - **Incident Severity**: `CRITICAL`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-12-11T10:20:56.980132`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
