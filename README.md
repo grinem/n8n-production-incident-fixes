@@ -1,7 +1,7 @@
 # 🛠️ n8n & Low-Code Production Incident Fixes (Live Knowledge Base)
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Showcase-brightgreen?style=flat-square&logo=github)](https://grinem.github.io/n8n-production-incident-fixes/)
-[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-236%20Verified-blue?style=flat-square)](cases/)
+[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-237%20Verified-blue?style=flat-square)](cases/)
 [![Emergency SLA](https://img.shields.io/badge/Incident%20SLA-%3C%206%20Hours-orange?style=flat-square)](https://hooktriage.com/#triage)
 [![Async Triage](https://img.shields.io/badge/Async%20Triage-Zero%20Calls-success?style=flat-square)](https://hooktriage.com/#triage)
 
@@ -38,10 +38,11 @@ All incident post-mortems in this repository are autonomously generated and sync
 
 ---
 
-## 📚 Documented Production Incidents (236)
+## 📚 Documented Production Incidents (237)
 
 | Ecosystem | Incident Case Study | Root Cause Snapshot | Severity | Solution Link |
 |:----------|:--------------------|:--------------------|:--------:|:-------------:|
+| **n8n** | [N8n Cloud OAuth2 fails before request: “Unable to sign without access token”](cases/n8n-cloud-oauth2-fails-before-request-unable-to-sign-without-acce.md) | This usually happens with Zoho because passing `access_type=offline` alone does not force Zoho to reissue a refresh token if the integration was authorized previously. Without `... | 🔴 `CRITICAL` | [**Solution**](cases/n8n-cloud-oauth2-fails-before-request-unable-to-sign-without-acce.md) |
 | **n8n** | [After the free error email workflow post: how do you stop alerts piling up when something fails 50 times in an hour?](cases/after-the-free-error-email-workflow-post-how-do-you-stop-alerts-p.md) | You don't need a second scheduled workflow or database polling to handle alert fatigue. Keep the single error workflow, but drop a Redis node or a key-value store check right af... | 🔴 `CRITICAL` | [**Solution**](cases/after-the-free-error-email-workflow-post-how-do-you-stop-alerts-p.md) |
 | **n8n** | [N8n webhook works in test mode but doesn’t trigger from my website](cases/n8n-webhook-works-in-test-mode-but-doesn-t-trigger-from-my-websit.md) | In n8n, a 404 on a POST request indicates either the workflow is currently toggled off (inactive) or the client is still targeting the ephemeral `/webhook-test/` endpoint instea... | 🟡 `MEDIUM` | [**Solution**](cases/n8n-webhook-works-in-test-mode-but-doesn-t-trigger-from-my-websit.md) |
 | **n8n** | [Queue mode on a single VPS for about 30 workflows: worth it or overkill](cases/queue-mode-on-a-single-vps-for-about-30-workflows-worth-it-or-ove.md) | The UI lag and webhook drops happen because the default n8n execution mode runs the webhook HTTP server, frontend, and workflow engine inside the exact same Node.js event loop. ... | 🟡 `MEDIUM` | [**Solution**](cases/queue-mode-on-a-single-vps-for-about-30-workflows-worth-it-or-ove.md) |
