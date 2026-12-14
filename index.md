@@ -13,9 +13,9 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 
 ### 📊 Real-Time Operations Telemetry
-- **Total Production Incidents Documented**: `237`
+- **Total Production Incidents Documented**: `239`
 - **Active Incident Resolvers**: Automated Production Radar + Lead SRE Engineer
-- **Breakdown by Platform**: **n8n**: 136 | **Make.com**: 42 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3 | **Zapier**: 1
+- **Breakdown by Platform**: **n8n**: 138 | **Make.com**: 42 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3 | **Zapier**: 1
 - **Average Diagnosis & Root-Cause Pinpoint**: `< 15 Minutes`
 
 ---
@@ -24,6 +24,8 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 | Ecosystem | Incident Summary | Root Cause Snapshot | Severity | Resolution Guide |
 |:----------|:-----------------|:--------------------|:--------:|:----------------:|
+| **n8n** | [Claude.ai MCP OAuth Authentication Fails in n8n 3.5.6](cases/claude-ai-mcp-oauth-authentication-fails-in-n8n-3-5-6.html) | This error usually comes down to an audience (`aud`) or issuer (`iss`) mismatch caused by the reverse proxy headers. When Claude calls `/mcp-server/http`, n8n validates the inco... | 🔴 `CRITICAL` | [**View Solution →**](cases/claude-ai-mcp-oauth-authentication-fails-in-n8n-3-5-6.html) |
+| **n8n** | [Subject: Google Sheets node fails to execute — Lost connection to server](cases/subject-google-sheets-node-fails-to-execute-lost-connection-to-se.html) | A "Lost connection to server" error paired with a missing execution record almost always points to an Out of Memory (OOM) kill crashing the worker container and severing the edi... | 🔴 `CRITICAL` | [**View Solution →**](cases/subject-google-sheets-node-fails-to-execute-lost-connection-to-se.html) |
 | **n8n** | [N8n Cloud OAuth2 fails before request: “Unable to sign without access token”](cases/n8n-cloud-oauth2-fails-before-request-unable-to-sign-without-acce.html) | This usually happens with Zoho because passing `access_type=offline` alone does not force Zoho to reissue a refresh token if the integration was authorized previously. Without `... | 🔴 `CRITICAL` | [**View Solution →**](cases/n8n-cloud-oauth2-fails-before-request-unable-to-sign-without-acce.html) |
 | **n8n** | [After the free error email workflow post: how do you stop alerts piling up when something fails 50 times in an hour?](cases/after-the-free-error-email-workflow-post-how-do-you-stop-alerts-p.html) | You don't need a second scheduled workflow or database polling to handle alert fatigue. Keep the single error workflow, but drop a Redis node or a key-value store check right af... | 🔴 `CRITICAL` | [**View Solution →**](cases/after-the-free-error-email-workflow-post-how-do-you-stop-alerts-p.html) |
 | **n8n** | [N8n webhook works in test mode but doesn’t trigger from my website](cases/n8n-webhook-works-in-test-mode-but-doesn-t-trigger-from-my-websit.html) | In n8n, a 404 on a POST request indicates either the workflow is currently toggled off (inactive) or the client is still targeting the ephemeral `/webhook-test/` endpoint instea... | 🟡 `MEDIUM` | [**View Solution →**](cases/n8n-webhook-works-in-test-mode-but-doesn-t-trigger-from-my-websit.html) |

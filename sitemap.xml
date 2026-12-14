@@ -7,6 +7,18 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://hooktriage.com/cases/claude-ai-mcp-oauth-authentication-fails-in-n8n-3-5-6.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hooktriage.com/cases/subject-google-sheets-node-fails-to-execute-lost-connection-to-se.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://hooktriage.com/cases/n8n-cloud-oauth2-fails-before-request-unable-to-sign-without-acce.html</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
