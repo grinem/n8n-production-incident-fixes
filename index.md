@@ -13,9 +13,9 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 
 ### 📊 Real-Time Operations Telemetry
-- **Total Production Incidents Documented**: `235`
+- **Total Production Incidents Documented**: `236`
 - **Active Incident Resolvers**: Automated Production Radar + Lead SRE Engineer
-- **Breakdown by Platform**: **n8n**: 134 | **Make.com**: 42 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3 | **Zapier**: 1
+- **Breakdown by Platform**: **n8n**: 135 | **Make.com**: 42 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3 | **Zapier**: 1
 - **Average Diagnosis & Root-Cause Pinpoint**: `< 15 Minutes`
 
 ---
@@ -24,6 +24,7 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 | Ecosystem | Incident Summary | Root Cause Snapshot | Severity | Resolution Guide |
 |:----------|:-----------------|:--------------------|:--------:|:----------------:|
+| **n8n** | [After the free error email workflow post: how do you stop alerts piling up when something fails 50 times in an hour?](cases/after-the-free-error-email-workflow-post-how-do-you-stop-alerts-p.html) | You don't need a second scheduled workflow or database polling to handle alert fatigue. Keep the single error workflow, but drop a Redis node or a key-value store check right af... | 🔴 `CRITICAL` | [**View Solution →**](cases/after-the-free-error-email-workflow-post-how-do-you-stop-alerts-p.html) |
 | **n8n** | [N8n webhook works in test mode but doesn’t trigger from my website](cases/n8n-webhook-works-in-test-mode-but-doesn-t-trigger-from-my-websit.html) | In n8n, a 404 on a POST request indicates either the workflow is currently toggled off (inactive) or the client is still targeting the ephemeral `/webhook-test/` endpoint instea... | 🟡 `MEDIUM` | [**View Solution →**](cases/n8n-webhook-works-in-test-mode-but-doesn-t-trigger-from-my-websit.html) |
 | **n8n** | [Queue mode on a single VPS for about 30 workflows: worth it or overkill](cases/queue-mode-on-a-single-vps-for-about-30-workflows-worth-it-or-ove.html) | The UI lag and webhook drops happen because the default n8n execution mode runs the webhook HTTP server, frontend, and workflow engine inside the exact same Node.js event loop. ... | 🟡 `MEDIUM` | [**View Solution →**](cases/queue-mode-on-a-single-vps-for-about-30-workflows-worth-it-or-ove.html) |
 | **n8n** | [HTTP Request Node Help](cases/http-request-node-help.html) | Prospeo’s Search Person endpoint strictly validates both the structure of the filter object and the format of the domain. The `Error 400: Invalid filters` response occurs if the... | 🟠 `HIGH` | [**View Solution →**](cases/http-request-node-help.html) |
