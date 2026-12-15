@@ -19,7 +19,7 @@ slug: "queue-mode-on-a-single-vps-for-about-30-workflows-worth-it-or-ove"
 ## Incident Metadata
 - **Platform / Ecosystem**: `n8n`
 - **Incident Severity**: `MEDIUM`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-12-13T11:40:51.895759`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
