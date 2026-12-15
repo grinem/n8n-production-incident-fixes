@@ -13,9 +13,9 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 
 ### 📊 Real-Time Operations Telemetry
-- **Total Production Incidents Documented**: `241`
+- **Total Production Incidents Documented**: `242`
 - **Active Incident Resolvers**: Automated Production Radar + Lead SRE Engineer
-- **Breakdown by Platform**: **n8n**: 138 | **Make.com**: 44 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3 | **Zapier**: 1
+- **Breakdown by Platform**: **n8n**: 138 | **Make.com**: 45 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Baserow**: 3 | **Meta / Webhooks**: 3 | **Zapier**: 1
 - **Average Diagnosis & Root-Cause Pinpoint**: `< 15 Minutes`
 
 ---
@@ -24,6 +24,7 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 | Ecosystem | Incident Summary | Root Cause Snapshot | Severity | Resolution Guide |
 |:----------|:-----------------|:--------------------|:--------:|:----------------:|
+| **Make.com** | [WhatsApp Business Cloud Connection Error 400](cases/whatsapp-business-cloud-connection-error-400.html) | Check whether your Meta Business Portfolio has an active payment method assigned and verify if your user profile has full admin control over both the Business Portfolio and the ... | 🟠 `HIGH` | [**View Solution →**](cases/whatsapp-business-cloud-connection-error-400.html) |
 | **Make.com** | [WhatsApp Cloud: all sends fail with #131032 Invalid Test Phone Number](cases/whatsapp-cloud-all-sends-fail-with-131032-invalid-test-phone-numb.html) | Since this reproduces directly in Graph API Explorer, the block is entirely inside Meta's routing and not related to Make. Error 131032 indicates Meta's internal state still fla... | 🟠 `HIGH` | [**View Solution →**](cases/whatsapp-cloud-all-sends-fail-with-131032-invalid-test-phone-numb.html) |
 | **Make.com** | [How do you deal with 403s when scraping with Make?](cases/how-do-you-deal-with-403s-when-scraping-with-make.html) | Make routes all outgoing HTTP requests through shared datacenter IP pools that Cloudflare, Datadome, and AWS WAF actively flag as automated traffic. Adding delays or retries won... | 🟠 `HIGH` | [**View Solution →**](cases/how-do-you-deal-with-403s-when-scraping-with-make.html) |
 | **n8n** | [Claude.ai MCP OAuth Authentication Fails in n8n 3.5.6](cases/claude-ai-mcp-oauth-authentication-fails-in-n8n-3-5-6.html) | This error usually comes down to an audience (`aud`) or issuer (`iss`) mismatch caused by the reverse proxy headers. When Claude calls `/mcp-server/http`, n8n validates the inco... | 🔴 `CRITICAL` | [**View Solution →**](cases/claude-ai-mcp-oauth-authentication-fails-in-n8n-3-5-6.html) |
