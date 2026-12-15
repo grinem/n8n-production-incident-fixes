@@ -1,7 +1,7 @@
 # 🛠️ n8n & Low-Code Production Incident Fixes (Live Knowledge Base)
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Showcase-brightgreen?style=flat-square&logo=github)](https://grinem.github.io/n8n-production-incident-fixes/)
-[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-242%20Verified-blue?style=flat-square)](cases/)
+[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-244%20Verified-blue?style=flat-square)](cases/)
 [![Emergency SLA](https://img.shields.io/badge/Incident%20SLA-%3C%206%20Hours-orange?style=flat-square)](https://hooktriage.com/#triage)
 [![Async Triage](https://img.shields.io/badge/Async%20Triage-Zero%20Calls-success?style=flat-square)](https://hooktriage.com/#triage)
 
@@ -38,10 +38,12 @@ All incident post-mortems in this repository are autonomously generated and sync
 
 ---
 
-## 📚 Documented Production Incidents (242)
+## 📚 Documented Production Incidents (244)
 
 | Ecosystem | Incident Case Study | Root Cause Snapshot | Severity | Solution Link |
 |:----------|:--------------------|:--------------------|:--------:|:-------------:|
+| **Zapier** | [Round-robin keeps sending the job to someone who can't do it. How do you route by skill in Zapier?](cases/round-robin-keeps-sending-the-job-to-someone-who-can-t-do-it-how.md) | Blind round-robin steps in Zapier only increment an arbitrary counter in Storage, ignoring job criteria and tech qualifications completely. Trying to patch this with nested Filt... | 🟡 `MEDIUM` | [**Solution**](cases/round-robin-keeps-sending-the-job-to-someone-who-can-t-do-it-how.md) |
+| **Baserow** | [Importazione backup Baserow: errore azienda non affidabile](cases/importazione-backup-baserow-errore-azienda-non-affidabile.md) | Baserow Cloud enforces cryptographic signature checks on workspace and application ZIP archives, accepting only files signed by Baserow's official key authority (primarily for o... | 🟠 `HIGH` | [**Solution**](cases/importazione-backup-baserow-errore-azienda-non-affidabile.md) |
 | **Make.com** | [WhatsApp Business Cloud Connection Error 400](cases/whatsapp-business-cloud-connection-error-400.md) | Check whether your Meta Business Portfolio has an active payment method assigned and verify if your user profile has full admin control over both the Business Portfolio and the ... | 🟠 `HIGH` | [**Solution**](cases/whatsapp-business-cloud-connection-error-400.md) |
 | **Make.com** | [WhatsApp Cloud: all sends fail with #131032 Invalid Test Phone Number](cases/whatsapp-cloud-all-sends-fail-with-131032-invalid-test-phone-numb.md) | Since this reproduces directly in Graph API Explorer, the block is entirely inside Meta's routing and not related to Make. Error 131032 indicates Meta's internal state still fla... | 🟠 `HIGH` | [**Solution**](cases/whatsapp-cloud-all-sends-fail-with-131032-invalid-test-phone-numb.md) |
 | **Make.com** | [How do you deal with 403s when scraping with Make?](cases/how-do-you-deal-with-403s-when-scraping-with-make.md) | Make routes all outgoing HTTP requests through shared datacenter IP pools that Cloudflare, Datadome, and AWS WAF actively flag as automated traffic. Adding delays or retries won... | 🟠 `HIGH` | [**Solution**](cases/how-do-you-deal-with-403s-when-scraping-with-make.md) |
