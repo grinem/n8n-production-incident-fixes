@@ -19,7 +19,7 @@ slug: "pinterest-connection-keeps-failing-with-sc424-401-authentication"
 ## Incident Metadata
 - **Platform / Ecosystem**: `Make.com`
 - **Incident Severity**: `MEDIUM`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-12-16T12:41:37.671242`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
