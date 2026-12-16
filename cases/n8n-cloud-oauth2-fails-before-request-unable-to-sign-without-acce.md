@@ -19,7 +19,7 @@ slug: "n8n-cloud-oauth2-fails-before-request-unable-to-sign-without-acce"
 ## Incident Metadata
 - **Platform / Ecosystem**: `n8n`
 - **Incident Severity**: `CRITICAL`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-12-14T04:53:05.270967`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
