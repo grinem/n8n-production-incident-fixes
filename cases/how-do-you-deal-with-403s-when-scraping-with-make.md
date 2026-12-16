@@ -19,7 +19,7 @@ slug: "how-do-you-deal-with-403s-when-scraping-with-make"
 ## Incident Metadata
 - **Platform / Ecosystem**: `Make.com`
 - **Incident Severity**: `HIGH`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-12-14T08:01:40.075494`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
