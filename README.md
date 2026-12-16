@@ -1,7 +1,7 @@
 # 🛠️ n8n & Low-Code Production Incident Fixes (Live Knowledge Base)
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Showcase-brightgreen?style=flat-square&logo=github)](https://grinem.github.io/n8n-production-incident-fixes/)
-[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-245%20Verified-blue?style=flat-square)](cases/)
+[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-246%20Verified-blue?style=flat-square)](cases/)
 [![Emergency SLA](https://img.shields.io/badge/Incident%20SLA-%3C%206%20Hours-orange?style=flat-square)](https://hooktriage.com/#triage)
 [![Async Triage](https://img.shields.io/badge/Async%20Triage-Zero%20Calls-success?style=flat-square)](https://hooktriage.com/#triage)
 
@@ -38,10 +38,11 @@ All incident post-mortems in this repository are autonomously generated and sync
 
 ---
 
-## 📚 Documented Production Incidents (245)
+## 📚 Documented Production Incidents (246)
 
 | Ecosystem | Incident Case Study | Root Cause Snapshot | Severity | Solution Link |
 |:----------|:--------------------|:--------------------|:--------:|:-------------:|
+| **Make.com** | [Pinterest connection keeps failing with SC424 / 401 Authentication failed](cases/pinterest-connection-keeps-failing-with-sc424-401-authentication.md) | The 401 response from `[https]://api[.]pinterest[.]com/v5/oauth/token` indicates that Pinterest is rejecting Make’s platform-level OAuth credentials during the token exchange ha... | 🟡 `MEDIUM` | [**Solution**](cases/pinterest-connection-keeps-failing-with-sc424-401-authentication.md) |
 | **n8n** | [Annual utility statement from my landlord filed under the wrong year by Mistral 7B](cases/annual-utility-statement-from-my-landlord-filed-under-the-wrong-y.md) | 7B models suffer heavily from primacy bias and will grab the first prominent date token in the header if asked to decide the folder year directly. The reliable fix is to separat... | 🟡 `MEDIUM` | [**Solution**](cases/annual-utility-statement-from-my-landlord-filed-under-the-wrong-y.md) |
 | **Zapier** | [Round-robin keeps sending the job to someone who can't do it. How do you route by skill in Zapier?](cases/round-robin-keeps-sending-the-job-to-someone-who-can-t-do-it-how.md) | Blind round-robin steps in Zapier only increment an arbitrary counter in Storage, ignoring job criteria and tech qualifications completely. Trying to patch this with nested Filt... | 🟡 `MEDIUM` | [**Solution**](cases/round-robin-keeps-sending-the-job-to-someone-who-can-t-do-it-how.md) |
 | **Baserow** | [Importazione backup Baserow: errore azienda non affidabile](cases/importazione-backup-baserow-errore-azienda-non-affidabile.md) | Baserow Cloud enforces cryptographic signature checks on workspace and application ZIP archives, accepting only files signed by Baserow's official key authority (primarily for o... | 🟠 `HIGH` | [**Solution**](cases/importazione-backup-baserow-errore-azienda-non-affidabile.md) |
