@@ -19,7 +19,7 @@ slug: "claude-ai-mcp-oauth-authentication-fails-in-n8n-3-5-6"
 ## Incident Metadata
 - **Platform / Ecosystem**: `n8n`
 - **Incident Severity**: `CRITICAL`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-12-14T05:31:26.534483`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
