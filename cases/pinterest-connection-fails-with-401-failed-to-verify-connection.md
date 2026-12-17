@@ -19,7 +19,7 @@ slug: "pinterest-connection-fails-with-401-failed-to-verify-connection"
 ## Incident Metadata
 - **Platform / Ecosystem**: `Make.com`
 - **Incident Severity**: `CRITICAL`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-12-17T12:01:47.852924`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
