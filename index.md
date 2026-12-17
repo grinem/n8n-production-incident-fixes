@@ -13,9 +13,9 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 
 ### 📊 Real-Time Operations Telemetry
-- **Total Production Incidents Documented**: `247`
+- **Total Production Incidents Documented**: `248`
 - **Active Incident Resolvers**: Automated Production Radar + Lead SRE Engineer
-- **Breakdown by Platform**: **n8n**: 139 | **Make.com**: 46 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Meta / Webhooks**: 4 | **Baserow**: 4 | **Zapier**: 2
+- **Breakdown by Platform**: **n8n**: 140 | **Make.com**: 46 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Meta / Webhooks**: 4 | **Baserow**: 4 | **Zapier**: 2
 - **Average Diagnosis & Root-Cause Pinpoint**: `< 15 Minutes`
 
 ---
@@ -24,6 +24,7 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 | Ecosystem | Incident Summary | Root Cause Snapshot | Severity | Resolution Guide |
 |:----------|:-----------------|:--------------------|:--------:|:----------------:|
+| **n8n** | [Google Drive node v3 "Copy file" returns 403 although the copy is created](cases/google-drive-node-v3-copy-file-returns-403-although-the-copy-is-c.html) | Google Drive enforces a strict permission check where modifying or inheriting `viewersCanCopyContent` / `copyRequiresWriterPermission` requires the Shared Drive `organizer` (Man... | 🟠 `HIGH` | [**View Solution →**](cases/google-drive-node-v3-copy-file-returns-403-although-the-copy-is-c.html) |
 | **Meta / Webhooks** | [Instant alert for new Facebook Page messages without App Review?](cases/instant-alert-for-new-facebook-page-messages-without-app-review.html) | If you use Zapier's native Facebook Pages integration instead of your own custom Meta app, you bypass your app's Development Mode restrictions entirely because Zapier connects t... | 🟠 `HIGH` | [**View Solution →**](cases/instant-alert-for-new-facebook-page-messages-without-app-review.html) |
 | **Make.com** | [Pinterest connection keeps failing with SC424 / 401 Authentication failed](cases/pinterest-connection-keeps-failing-with-sc424-401-authentication.html) | The 401 response from `[https]://api[.]pinterest[.]com/v5/oauth/token` indicates that Pinterest is rejecting Make’s platform-level OAuth credentials during the token exchange ha... | 🟡 `MEDIUM` | [**View Solution →**](cases/pinterest-connection-keeps-failing-with-sc424-401-authentication.html) |
 | **n8n** | [Annual utility statement from my landlord filed under the wrong year by Mistral 7B](cases/annual-utility-statement-from-my-landlord-filed-under-the-wrong-y.html) | 7B models suffer heavily from primacy bias and will grab the first prominent date token in the header if asked to decide the folder year directly. The reliable fix is to separat... | 🟡 `MEDIUM` | [**View Solution →**](cases/annual-utility-statement-from-my-landlord-filed-under-the-wrong-y.html) |

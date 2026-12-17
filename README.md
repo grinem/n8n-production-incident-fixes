@@ -1,7 +1,7 @@
 # 🛠️ n8n & Low-Code Production Incident Fixes (Live Knowledge Base)
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Showcase-brightgreen?style=flat-square&logo=github)](https://grinem.github.io/n8n-production-incident-fixes/)
-[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-247%20Verified-blue?style=flat-square)](cases/)
+[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-248%20Verified-blue?style=flat-square)](cases/)
 [![Emergency SLA](https://img.shields.io/badge/Incident%20SLA-%3C%206%20Hours-orange?style=flat-square)](https://hooktriage.com/#triage)
 [![Async Triage](https://img.shields.io/badge/Async%20Triage-Zero%20Calls-success?style=flat-square)](https://hooktriage.com/#triage)
 
@@ -38,10 +38,11 @@ All incident post-mortems in this repository are autonomously generated and sync
 
 ---
 
-## 📚 Documented Production Incidents (247)
+## 📚 Documented Production Incidents (248)
 
 | Ecosystem | Incident Case Study | Root Cause Snapshot | Severity | Solution Link |
 |:----------|:--------------------|:--------------------|:--------:|:-------------:|
+| **n8n** | [Google Drive node v3 "Copy file" returns 403 although the copy is created](cases/google-drive-node-v3-copy-file-returns-403-although-the-copy-is-c.md) | Google Drive enforces a strict permission check where modifying or inheriting `viewersCanCopyContent` / `copyRequiresWriterPermission` requires the Shared Drive `organizer` (Man... | 🟠 `HIGH` | [**Solution**](cases/google-drive-node-v3-copy-file-returns-403-although-the-copy-is-c.md) |
 | **Meta / Webhooks** | [Instant alert for new Facebook Page messages without App Review?](cases/instant-alert-for-new-facebook-page-messages-without-app-review.md) | If you use Zapier's native Facebook Pages integration instead of your own custom Meta app, you bypass your app's Development Mode restrictions entirely because Zapier connects t... | 🟠 `HIGH` | [**Solution**](cases/instant-alert-for-new-facebook-page-messages-without-app-review.md) |
 | **Make.com** | [Pinterest connection keeps failing with SC424 / 401 Authentication failed](cases/pinterest-connection-keeps-failing-with-sc424-401-authentication.md) | The 401 response from `[https]://api[.]pinterest[.]com/v5/oauth/token` indicates that Pinterest is rejecting Make’s platform-level OAuth credentials during the token exchange ha... | 🟡 `MEDIUM` | [**Solution**](cases/pinterest-connection-keeps-failing-with-sc424-401-authentication.md) |
 | **n8n** | [Annual utility statement from my landlord filed under the wrong year by Mistral 7B](cases/annual-utility-statement-from-my-landlord-filed-under-the-wrong-y.md) | 7B models suffer heavily from primacy bias and will grab the first prominent date token in the header if asked to decide the folder year directly. The reliable fix is to separat... | 🟡 `MEDIUM` | [**Solution**](cases/annual-utility-statement-from-my-landlord-filed-under-the-wrong-y.md) |
