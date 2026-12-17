@@ -13,9 +13,9 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 
 ### 📊 Real-Time Operations Telemetry
-- **Total Production Incidents Documented**: `248`
+- **Total Production Incidents Documented**: `249`
 - **Active Incident Resolvers**: Automated Production Radar + Lead SRE Engineer
-- **Breakdown by Platform**: **n8n**: 140 | **Make.com**: 46 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Meta / Webhooks**: 4 | **Baserow**: 4 | **Zapier**: 2
+- **Breakdown by Platform**: **n8n**: 140 | **Make.com**: 47 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Meta / Webhooks**: 4 | **Baserow**: 4 | **Zapier**: 2
 - **Average Diagnosis & Root-Cause Pinpoint**: `< 15 Minutes`
 
 ---
@@ -24,6 +24,7 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 | Ecosystem | Incident Summary | Root Cause Snapshot | Severity | Resolution Guide |
 |:----------|:-----------------|:--------------------|:--------:|:----------------:|
+| **Make.com** | [Pinterest Connection Fails with 401 – Failed to Verify Connection](cases/pinterest-connection-fails-with-401-failed-to-verify-connection.html) | This 401 error during connection verification almost always happens when attempting to connect a standard personal Pinterest account. Make's native Pinterest app relies on Pinte... | 🔴 `CRITICAL` | [**View Solution →**](cases/pinterest-connection-fails-with-401-failed-to-verify-connection.html) |
 | **n8n** | [Google Drive node v3 "Copy file" returns 403 although the copy is created](cases/google-drive-node-v3-copy-file-returns-403-although-the-copy-is-c.html) | Google Drive enforces a strict permission check where modifying or inheriting `viewersCanCopyContent` / `copyRequiresWriterPermission` requires the Shared Drive `organizer` (Man... | 🟠 `HIGH` | [**View Solution →**](cases/google-drive-node-v3-copy-file-returns-403-although-the-copy-is-c.html) |
 | **Meta / Webhooks** | [Instant alert for new Facebook Page messages without App Review?](cases/instant-alert-for-new-facebook-page-messages-without-app-review.html) | If you use Zapier's native Facebook Pages integration instead of your own custom Meta app, you bypass your app's Development Mode restrictions entirely because Zapier connects t... | 🟠 `HIGH` | [**View Solution →**](cases/instant-alert-for-new-facebook-page-messages-without-app-review.html) |
 | **Make.com** | [Pinterest connection keeps failing with SC424 / 401 Authentication failed](cases/pinterest-connection-keeps-failing-with-sc424-401-authentication.html) | The 401 response from `[https]://api[.]pinterest[.]com/v5/oauth/token` indicates that Pinterest is rejecting Make’s platform-level OAuth credentials during the token exchange ha... | 🟡 `MEDIUM` | [**View Solution →**](cases/pinterest-connection-keeps-failing-with-sc424-401-authentication.html) |
