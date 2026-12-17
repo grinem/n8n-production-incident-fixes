@@ -19,7 +19,7 @@ slug: "importazione-backup-baserow-errore-azienda-non-affidabile"
 ## Incident Metadata
 - **Platform / Ecosystem**: `Baserow`
 - **Incident Severity**: `HIGH`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-12-15T12:41:53.665979`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
