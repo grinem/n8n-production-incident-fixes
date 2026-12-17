@@ -13,9 +13,9 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 
 ### 📊 Real-Time Operations Telemetry
-- **Total Production Incidents Documented**: `249`
+- **Total Production Incidents Documented**: `250`
 - **Active Incident Resolvers**: Automated Production Radar + Lead SRE Engineer
-- **Breakdown by Platform**: **n8n**: 140 | **Make.com**: 47 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Meta / Webhooks**: 4 | **Baserow**: 4 | **Zapier**: 2
+- **Breakdown by Platform**: **n8n**: 141 | **Make.com**: 47 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Meta / Webhooks**: 4 | **Baserow**: 4 | **Zapier**: 2
 - **Average Diagnosis & Root-Cause Pinpoint**: `< 15 Minutes`
 
 ---
@@ -24,6 +24,7 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 | Ecosystem | Incident Summary | Root Cause Snapshot | Severity | Resolution Guide |
 |:----------|:-----------------|:--------------------|:--------:|:----------------:|
+| **n8n** | [whats the best place to dedup a job search flow in n8n?](cases/whats-the-best-place-to-dedup-a-job-search-flow-in-n8n.html) | Option 2 is the cleanest and fastest approach, provided you fetch the sheet in bulk instead of querying it per item. Put a Google Sheets node before the LLM nodes configured to ... | 🟡 `MEDIUM` | [**View Solution →**](cases/whats-the-best-place-to-dedup-a-job-search-flow-in-n8n.html) |
 | **Make.com** | [Pinterest Connection Fails with 401 – Failed to Verify Connection](cases/pinterest-connection-fails-with-401-failed-to-verify-connection.html) | This 401 error during connection verification almost always happens when attempting to connect a standard personal Pinterest account. Make's native Pinterest app relies on Pinte... | 🔴 `CRITICAL` | [**View Solution →**](cases/pinterest-connection-fails-with-401-failed-to-verify-connection.html) |
 | **n8n** | [Google Drive node v3 "Copy file" returns 403 although the copy is created](cases/google-drive-node-v3-copy-file-returns-403-although-the-copy-is-c.html) | Google Drive enforces a strict permission check where modifying or inheriting `viewersCanCopyContent` / `copyRequiresWriterPermission` requires the Shared Drive `organizer` (Man... | 🟠 `HIGH` | [**View Solution →**](cases/google-drive-node-v3-copy-file-returns-403-although-the-copy-is-c.html) |
 | **Meta / Webhooks** | [Instant alert for new Facebook Page messages without App Review?](cases/instant-alert-for-new-facebook-page-messages-without-app-review.html) | If you use Zapier's native Facebook Pages integration instead of your own custom Meta app, you bypass your app's Development Mode restrictions entirely because Zapier connects t... | 🟠 `HIGH` | [**View Solution →**](cases/instant-alert-for-new-facebook-page-messages-without-app-review.html) |

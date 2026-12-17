@@ -19,7 +19,7 @@ slug: "google-drive-node-v3-copy-file-returns-403-although-the-copy-is-c"
 ## Incident Metadata
 - **Platform / Ecosystem**: `n8n`
 - **Incident Severity**: `HIGH`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-12-17T10:01:52.626015`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
