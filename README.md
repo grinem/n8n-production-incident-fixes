@@ -1,7 +1,7 @@
 # 🛠️ n8n & Low-Code Production Incident Fixes (Live Knowledge Base)
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Showcase-brightgreen?style=flat-square&logo=github)](https://grinem.github.io/n8n-production-incident-fixes/)
-[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-250%20Verified-blue?style=flat-square)](cases/)
+[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-251%20Verified-blue?style=flat-square)](cases/)
 [![Emergency SLA](https://img.shields.io/badge/Incident%20SLA-%3C%206%20Hours-orange?style=flat-square)](https://hooktriage.com/#triage)
 [![Async Triage](https://img.shields.io/badge/Async%20Triage-Zero%20Calls-success?style=flat-square)](https://hooktriage.com/#triage)
 
@@ -38,10 +38,11 @@ All incident post-mortems in this repository are autonomously generated and sync
 
 ---
 
-## 📚 Documented Production Incidents (250)
+## 📚 Documented Production Incidents (251)
 
 | Ecosystem | Incident Case Study | Root Cause Snapshot | Severity | Solution Link |
 |:----------|:--------------------|:--------------------|:--------:|:-------------:|
+| **n8n** | [Agents Telegram channel: env var for webhook mode or polling](cases/agents-telegram-channel-env-var-for-webhook-mode-or-polling.md) | The heuristic in `TelegramIntegration.getMode()` assumes any non-localhost HTTPS URL is routable over the public internet, which breaks for split-horizon DNS or private PKI setu... | 🟠 `HIGH` | [**Solution**](cases/agents-telegram-channel-env-var-for-webhook-mode-or-polling.md) |
 | **n8n** | [whats the best place to dedup a job search flow in n8n?](cases/whats-the-best-place-to-dedup-a-job-search-flow-in-n8n.md) | Option 2 is the cleanest and fastest approach, provided you fetch the sheet in bulk instead of querying it per item. Put a Google Sheets node before the LLM nodes configured to ... | 🟡 `MEDIUM` | [**Solution**](cases/whats-the-best-place-to-dedup-a-job-search-flow-in-n8n.md) |
 | **Make.com** | [Pinterest Connection Fails with 401 – Failed to Verify Connection](cases/pinterest-connection-fails-with-401-failed-to-verify-connection.md) | This 401 error during connection verification almost always happens when attempting to connect a standard personal Pinterest account. Make's native Pinterest app relies on Pinte... | 🔴 `CRITICAL` | [**Solution**](cases/pinterest-connection-fails-with-401-failed-to-verify-connection.md) |
 | **n8n** | [Google Drive node v3 "Copy file" returns 403 although the copy is created](cases/google-drive-node-v3-copy-file-returns-403-although-the-copy-is-c.md) | Google Drive enforces a strict permission check where modifying or inheriting `viewersCanCopyContent` / `copyRequiresWriterPermission` requires the Shared Drive `organizer` (Man... | 🟠 `HIGH` | [**Solution**](cases/google-drive-node-v3-copy-file-returns-403-although-the-copy-is-c.md) |
