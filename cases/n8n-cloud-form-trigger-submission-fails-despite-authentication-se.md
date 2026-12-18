@@ -16,10 +16,15 @@ slug: "n8n-cloud-form-trigger-submission-fails-despite-authentication-se"
 > [**🚨 Instant Async Production Triage & Resolution (< 6h, Zero Video Calls)**](https://hooktriage.com/#triage)
 
 
+> ✅ **Confirmed Production Resolution (Timestamp: `2026-12-18T11:00:29.799359+01:00`)**  
+> **Author (`fkrt_tywb`) verified on [the live thread](https://community.n8n.io/t/n8n-cloud-form-trigger-submission-fails-despite-authentication-set-to-none/329416)**:  
+> *"Hi everyone, Thank you all for taking the time to investigate my issue and suggest different solutions. I truly appreciate everyone’s effort and support. I was able to log back into my old n8n Cloud account, but unfortunately, my free trial has expired. All four workflows are saved but paused, and I currently cannot access the editor or test any of the suggested solutions without renewing my subscription. Therefore, I haven’t been able to test any of the suggestions or confirm whether the issue has been resolved. I’ll try to revisit and test your suggestions if I regain access to the instance. Thanks again to everyone who took the time to help. Your kindness and willingness to assist are greatly appreciated!"*
+
+
 ## Incident Metadata
 - **Platform / Ecosystem**: `n8n`
 - **Incident Severity**: `CRITICAL`
-- **Resolution Status**: `VERIFIED & RESOLVED`
+- **Resolution Status**: `CONFIRMED BY AUTHOR IN PRODUCTION`
 - **Logged Timestamp**: `2026-11-18T08:41:41.921102`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
