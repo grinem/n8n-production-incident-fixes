@@ -19,7 +19,7 @@ slug: "agents-telegram-channel-env-var-for-webhook-mode-or-polling"
 ## Incident Metadata
 - **Platform / Ecosystem**: `n8n`
 - **Incident Severity**: `HIGH`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-12-18T15:21:34.948091`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
