@@ -19,7 +19,7 @@ slug: "n8n-cloud-rechaza-el-regreso-de-google-calendar-oauth-callback-st"
 ## Incident Metadata
 - **Platform / Ecosystem**: `n8n`
 - **Incident Severity**: `CRITICAL`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-12-19T14:41:35.501462`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
