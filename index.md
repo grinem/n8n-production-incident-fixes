@@ -13,9 +13,9 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 
 ### 📊 Real-Time Operations Telemetry
-- **Total Production Incidents Documented**: `252`
+- **Total Production Incidents Documented**: `253`
 - **Active Incident Resolvers**: Automated Production Radar + Lead SRE Engineer
-- **Breakdown by Platform**: **n8n**: 143 | **Make.com**: 47 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Meta / Webhooks**: 4 | **Baserow**: 4 | **Zapier**: 2
+- **Breakdown by Platform**: **n8n**: 144 | **Make.com**: 47 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Meta / Webhooks**: 4 | **Baserow**: 4 | **Zapier**: 2
 - **Average Diagnosis & Root-Cause Pinpoint**: `< 15 Minutes`
 
 ---
@@ -24,6 +24,7 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 | Ecosystem | Incident Summary | Root Cause Snapshot | Severity | Resolution Guide |
 |:----------|:-----------------|:--------------------|:--------:|:----------------:|
+| **n8n** | [Best way to retry a failed HTTP Request node with exponential backoff?](cases/best-way-to-retry-a-failed-http-request-node-with-exponential-bac.html) | Set the HTTP Request node's **On Error** setting to **Continue Regular Output** so 4xx/5xx responses pass downstream instead of halting execution. Follow it with an **If** node ... | 🟠 `HIGH` | [**View Solution →**](cases/best-way-to-retry-a-failed-http-request-node-with-exponential-bac.html) |
 | **n8n** | [N8n Cloud rechaza el regreso de Google Calendar: «OAuth callback state is invalid»](cases/n8n-cloud-rechaza-el-regreso-de-google-calendar-oauth-callback-st.html) | The "OAuth callback state is invalid" error happens when n8n cannot verify the incoming CSRF state parameter against the session cookie stored during credential creation. On n8n... | 🔴 `CRITICAL` | [**View Solution →**](cases/n8n-cloud-rechaza-el-regreso-de-google-calendar-oauth-callback-st.html) |
 | **n8n** | [Agents Telegram channel: env var for webhook mode or polling](cases/agents-telegram-channel-env-var-for-webhook-mode-or-polling.html) | The heuristic in `TelegramIntegration.getMode()` assumes any non-localhost HTTPS URL is routable over the public internet, which breaks for split-horizon DNS or private PKI setu... | 🟠 `HIGH` | [**View Solution →**](cases/agents-telegram-channel-env-var-for-webhook-mode-or-polling.html) |
 | **n8n** | [whats the best place to dedup a job search flow in n8n?](cases/whats-the-best-place-to-dedup-a-job-search-flow-in-n8n.html) | Option 2 is the cleanest and fastest approach, provided you fetch the sheet in bulk instead of querying it per item. Put a Google Sheets node before the LLM nodes configured to ... | 🟡 `MEDIUM` | [**View Solution →**](cases/whats-the-best-place-to-dedup-a-job-search-flow-in-n8n.html) |
