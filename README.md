@@ -1,7 +1,7 @@
 # 🛠️ n8n & Low-Code Production Incident Fixes (Live Knowledge Base)
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Showcase-brightgreen?style=flat-square&logo=github)](https://grinem.github.io/n8n-production-incident-fixes/)
-[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-253%20Verified-blue?style=flat-square)](cases/)
+[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-254%20Verified-blue?style=flat-square)](cases/)
 [![Emergency SLA](https://img.shields.io/badge/Incident%20SLA-%3C%206%20Hours-orange?style=flat-square)](https://hooktriage.com/#triage)
 [![Async Triage](https://img.shields.io/badge/Async%20Triage-Zero%20Calls-success?style=flat-square)](https://hooktriage.com/#triage)
 
@@ -38,10 +38,11 @@ All incident post-mortems in this repository are autonomously generated and sync
 
 ---
 
-## 📚 Documented Production Incidents (253)
+## 📚 Documented Production Incidents (254)
 
 | Ecosystem | Incident Case Study | Root Cause Snapshot | Severity | Solution Link |
 |:----------|:--------------------|:--------------------|:--------:|:-------------:|
+| **n8n** | [WhatsApp webhook configured in Meta but n8n still waiting for contact](cases/whatsapp-webhook-configured-in-meta-but-n8n-still-waiting-for-con.md) | The n8n WhatsApp setup wizard requires an actual incoming webhook event containing an active `contacts` and `messages` array tied to your Phone Number ID, which Meta's synthetic... | 🟡 `MEDIUM` | [**Solution**](cases/whatsapp-webhook-configured-in-meta-but-n8n-still-waiting-for-con.md) |
 | **n8n** | [Best way to retry a failed HTTP Request node with exponential backoff?](cases/best-way-to-retry-a-failed-http-request-node-with-exponential-bac.md) | Set the HTTP Request node's **On Error** setting to **Continue Regular Output** so 4xx/5xx responses pass downstream instead of halting execution. Follow it with an **If** node ... | 🟠 `HIGH` | [**Solution**](cases/best-way-to-retry-a-failed-http-request-node-with-exponential-bac.md) |
 | **n8n** | [N8n Cloud rechaza el regreso de Google Calendar: «OAuth callback state is invalid»](cases/n8n-cloud-rechaza-el-regreso-de-google-calendar-oauth-callback-st.md) | The "OAuth callback state is invalid" error happens when n8n cannot verify the incoming CSRF state parameter against the session cookie stored during credential creation. On n8n... | 🔴 `CRITICAL` | [**Solution**](cases/n8n-cloud-rechaza-el-regreso-de-google-calendar-oauth-callback-st.md) |
 | **n8n** | [Agents Telegram channel: env var for webhook mode or polling](cases/agents-telegram-channel-env-var-for-webhook-mode-or-polling.md) | The heuristic in `TelegramIntegration.getMode()` assumes any non-localhost HTTPS URL is routable over the public internet, which breaks for split-horizon DNS or private PKI setu... | 🟠 `HIGH` | [**Solution**](cases/agents-telegram-channel-env-var-for-webhook-mode-or-polling.md) |
