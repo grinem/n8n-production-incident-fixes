@@ -19,7 +19,7 @@ slug: "whatsapp-webhook-configured-in-meta-but-n8n-still-waiting-for-con"
 ## Incident Metadata
 - **Platform / Ecosystem**: `n8n`
 - **Incident Severity**: `MEDIUM`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-12-24T19:40:50.448960`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
