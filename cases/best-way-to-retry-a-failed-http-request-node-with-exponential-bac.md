@@ -19,7 +19,7 @@ slug: "best-way-to-retry-a-failed-http-request-node-with-exponential-bac"
 ## Incident Metadata
 - **Platform / Ecosystem**: `n8n`
 - **Incident Severity**: `HIGH`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-12-24T10:24:15.107102`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
