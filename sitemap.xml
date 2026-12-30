@@ -7,6 +7,18 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://hooktriage.com/cases/pinterest-connection-failing-with-401-authentication-error-sc424.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hooktriage.com/cases/pinterest-401-inactiveconsumer-error-two-existing-connections-fai.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://hooktriage.com/cases/teamleader-focus-connection-fails-oauth-errors-400-and-403.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>

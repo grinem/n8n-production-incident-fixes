@@ -13,9 +13,9 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 
 ### 📊 Real-Time Operations Telemetry
-- **Total Production Incidents Documented**: `256`
+- **Total Production Incidents Documented**: `258`
 - **Active Incident Resolvers**: Automated Production Radar + Lead SRE Engineer
-- **Breakdown by Platform**: **n8n**: 146 | **Make.com**: 48 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Meta / Webhooks**: 4 | **Baserow**: 4 | **Zapier**: 2
+- **Breakdown by Platform**: **n8n**: 146 | **Make.com**: 50 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Meta / Webhooks**: 4 | **Baserow**: 4 | **Zapier**: 2
 - **Average Diagnosis & Root-Cause Pinpoint**: `< 15 Minutes`
 
 ---
@@ -24,6 +24,8 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 | Ecosystem | Incident Summary | Root Cause Snapshot | Severity | Resolution Guide |
 |:----------|:-----------------|:--------------------|:--------:|:----------------:|
+| **Make.com** | [Pinterest Connection Failing with 401 Authentication Error (SC424) – Unable to Reauthorize](cases/pinterest-connection-failing-with-401-authentication-error-sc424.html) | That 401 `AccountValidationError` during the OAuth handshake typically occurs when Pinterest rejects Make's verification call right after exchanging the authorization code. In P... | 🟠 `HIGH` | [**View Solution →**](cases/pinterest-connection-failing-with-401-authentication-error-sc424.html) |
+| **Make.com** | [Pinterest 401 InactiveConsumer Error – Two Existing Connections Failing](cases/pinterest-401-inactiveconsumer-error-two-existing-connections-fai.html) | The `InactiveConsumer` error means Pinterest has deactivated or flagged Make's default shared OAuth developer app on their platform, which is why all users sharing that default ... | 🟠 `HIGH` | [**View Solution →**](cases/pinterest-401-inactiveconsumer-error-two-existing-connections-fai.html) |
 | **Make.com** | [Teamleader Focus connection fails – OAuth errors 400 and 403](cases/teamleader-focus-connection-fails-oauth-errors-400-and-403.html) | Check your Teamleader Focus Marketplace settings under authorized integrations to see if an older Integromat or Make authorization is stuck in a broken state. The 403 during OAu... | 🔴 `CRITICAL` | [**View Solution →**](cases/teamleader-focus-connection-fails-oauth-errors-400-and-403.html) |
 | **n8n** | [Template rejected as "not compatible with n8n 3.0": which node or setting?](cases/template-rejected-as-not-compatible-with-n8n-3-0-which-node-or-se.html) | The template validator tests workflows against the base n8n 3.0.0 runtime rather than your current 3.8.2 point release. Because this was built and exported from 3.8.2, several n... | 🟠 `HIGH` | [**View Solution →**](cases/template-rejected-as-not-compatible-with-n8n-3-0-which-node-or-se.html) |
 | **n8n** | [WhatsApp webhook configured in Meta but n8n still waiting for contact](cases/whatsapp-webhook-configured-in-meta-but-n8n-still-waiting-for-con.html) | The n8n WhatsApp setup wizard requires an actual incoming webhook event containing an active `contacts` and `messages` array tied to your Phone Number ID, which Meta's synthetic... | 🟡 `MEDIUM` | [**View Solution →**](cases/whatsapp-webhook-configured-in-meta-but-n8n-still-waiting-for-con.html) |
