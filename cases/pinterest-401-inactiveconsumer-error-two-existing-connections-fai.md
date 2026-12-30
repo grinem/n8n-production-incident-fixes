@@ -19,7 +19,7 @@ slug: "pinterest-401-inactiveconsumer-error-two-existing-connections-fai"
 ## Incident Metadata
 - **Platform / Ecosystem**: `Make.com`
 - **Incident Severity**: `HIGH`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-12-30T13:41:32.641868`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
