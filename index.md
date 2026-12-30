@@ -13,9 +13,9 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 
 ### 📊 Real-Time Operations Telemetry
-- **Total Production Incidents Documented**: `258`
+- **Total Production Incidents Documented**: `259`
 - **Active Incident Resolvers**: Automated Production Radar + Lead SRE Engineer
-- **Breakdown by Platform**: **n8n**: 146 | **Make.com**: 50 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Meta / Webhooks**: 4 | **Baserow**: 4 | **Zapier**: 2
+- **Breakdown by Platform**: **n8n**: 146 | **Make.com**: 51 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Meta / Webhooks**: 4 | **Baserow**: 4 | **Zapier**: 2
 - **Average Diagnosis & Root-Cause Pinpoint**: `< 15 Minutes`
 
 ---
@@ -24,6 +24,7 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 | Ecosystem | Incident Summary | Root Cause Snapshot | Severity | Resolution Guide |
 |:----------|:-----------------|:--------------------|:--------:|:----------------:|
+| **Make.com** | [Native webhook queue in Make – how to handle concurrent requests without losing them?](cases/native-webhook-queue-in-make-how-to-handle-concurrent-requests-wi.html) | Make does not provide a native HTTP buffer queue for webhooks. Setting "Maximum runs to start per minute" acts as an immediate edge rate-limiter, which is why any call exceeding... | 🟡 `MEDIUM` | [**View Solution →**](cases/native-webhook-queue-in-make-how-to-handle-concurrent-requests-wi.html) |
 | **Make.com** | [Pinterest Connection Failing with 401 Authentication Error (SC424) – Unable to Reauthorize](cases/pinterest-connection-failing-with-401-authentication-error-sc424.html) | That 401 `AccountValidationError` during the OAuth handshake typically occurs when Pinterest rejects Make's verification call right after exchanging the authorization code. In P... | 🟠 `HIGH` | [**View Solution →**](cases/pinterest-connection-failing-with-401-authentication-error-sc424.html) |
 | **Make.com** | [Pinterest 401 InactiveConsumer Error – Two Existing Connections Failing](cases/pinterest-401-inactiveconsumer-error-two-existing-connections-fai.html) | The `InactiveConsumer` error means Pinterest has deactivated or flagged Make's default shared OAuth developer app on their platform, which is why all users sharing that default ... | 🟠 `HIGH` | [**View Solution →**](cases/pinterest-401-inactiveconsumer-error-two-existing-connections-fai.html) |
 | **Make.com** | [Teamleader Focus connection fails – OAuth errors 400 and 403](cases/teamleader-focus-connection-fails-oauth-errors-400-and-403.html) | Check your Teamleader Focus Marketplace settings under authorized integrations to see if an older Integromat or Make authorization is stuck in a broken state. The 403 during OAu... | 🔴 `CRITICAL` | [**View Solution →**](cases/teamleader-focus-connection-fails-oauth-errors-400-and-403.html) |
