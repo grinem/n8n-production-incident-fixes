@@ -1,7 +1,7 @@
 # 🛠️ n8n & Low-Code Production Incident Fixes (Live Knowledge Base)
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Showcase-brightgreen?style=flat-square&logo=github)](https://grinem.github.io/n8n-production-incident-fixes/)
-[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-260%20Verified-blue?style=flat-square)](cases/)
+[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-261%20Verified-blue?style=flat-square)](cases/)
 [![Emergency SLA](https://img.shields.io/badge/Incident%20SLA-%3C%206%20Hours-orange?style=flat-square)](https://hooktriage.com/#triage)
 [![Async Triage](https://img.shields.io/badge/Async%20Triage-Zero%20Calls-success?style=flat-square)](https://hooktriage.com/#triage)
 
@@ -38,10 +38,11 @@ All incident post-mortems in this repository are autonomously generated and sync
 
 ---
 
-## 📚 Documented Production Incidents (260)
+## 📚 Documented Production Incidents (261)
 
 | Ecosystem | Incident Case Study | Root Cause Snapshot | Severity | Solution Link |
 |:----------|:--------------------|:--------------------|:--------:|:-------------:|
+| **Make.com** | [WhatsApp Business Cloud Connection Error 400 – Coexistence Mode](cases/whatsapp-business-cloud-connection-error-400-coexistence-mode.md) | The 400 verification error happens because Make’s embedded signup attempts Meta's standard number registration endpoint, which rejects phone numbers running WhatsApp Coexistence... | 🟠 `HIGH` | [**Solution**](cases/whatsapp-business-cloud-connection-error-400-coexistence-mode.md) |
 | **Make.com** | [Parsing exported JSON/CSV audit files in Make without burning credits on every row?](cases/parsing-exported-json-csv-audit-files-in-make-without-burning-cre.md) | An Iterator in Make only consumes 1 operation regardless of how many bundles it outputs, and route filters consume 0 operations. Putting a filter (`status Equal to Error`) direc... | 🟠 `HIGH` | [**Solution**](cases/parsing-exported-json-csv-audit-files-in-make-without-burning-cre.md) |
 | **Make.com** | [Native webhook queue in Make – how to handle concurrent requests without losing them?](cases/native-webhook-queue-in-make-how-to-handle-concurrent-requests-wi.md) | Make does not provide a native HTTP buffer queue for webhooks. Setting "Maximum runs to start per minute" acts as an immediate edge rate-limiter, which is why any call exceeding... | 🟡 `MEDIUM` | [**Solution**](cases/native-webhook-queue-in-make-how-to-handle-concurrent-requests-wi.md) |
 | **Make.com** | [Pinterest Connection Failing with 401 Authentication Error (SC424) – Unable to Reauthorize](cases/pinterest-connection-failing-with-401-authentication-error-sc424.md) | That 401 `AccountValidationError` during the OAuth handshake typically occurs when Pinterest rejects Make's verification call right after exchanging the authorization code. In P... | 🟠 `HIGH` | [**Solution**](cases/pinterest-connection-failing-with-401-authentication-error-sc424.md) |
