@@ -1,7 +1,7 @@
 # 🛠️ n8n & Low-Code Production Incident Fixes (Live Knowledge Base)
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Showcase-brightgreen?style=flat-square&logo=github)](https://grinem.github.io/n8n-production-incident-fixes/)
-[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-255%20Verified-blue?style=flat-square)](cases/)
+[![Incidents Resolved](https://img.shields.io/badge/Incidents%20Resolved-256%20Verified-blue?style=flat-square)](cases/)
 [![Emergency SLA](https://img.shields.io/badge/Incident%20SLA-%3C%206%20Hours-orange?style=flat-square)](https://hooktriage.com/#triage)
 [![Async Triage](https://img.shields.io/badge/Async%20Triage-Zero%20Calls-success?style=flat-square)](https://hooktriage.com/#triage)
 
@@ -38,10 +38,11 @@ All incident post-mortems in this repository are autonomously generated and sync
 
 ---
 
-## 📚 Documented Production Incidents (255)
+## 📚 Documented Production Incidents (256)
 
 | Ecosystem | Incident Case Study | Root Cause Snapshot | Severity | Solution Link |
 |:----------|:--------------------|:--------------------|:--------:|:-------------:|
+| **Make.com** | [Teamleader Focus connection fails – OAuth errors 400 and 403](cases/teamleader-focus-connection-fails-oauth-errors-400-and-403.md) | Check your Teamleader Focus Marketplace settings under authorized integrations to see if an older Integromat or Make authorization is stuck in a broken state. The 403 during OAu... | 🔴 `CRITICAL` | [**Solution**](cases/teamleader-focus-connection-fails-oauth-errors-400-and-403.md) |
 | **n8n** | [Template rejected as "not compatible with n8n 3.0": which node or setting?](cases/template-rejected-as-not-compatible-with-n8n-3-0-which-node-or-se.md) | The template validator tests workflows against the base n8n 3.0.0 runtime rather than your current 3.8.2 point release. Because this was built and exported from 3.8.2, several n... | 🟠 `HIGH` | [**Solution**](cases/template-rejected-as-not-compatible-with-n8n-3-0-which-node-or-se.md) |
 | **n8n** | [WhatsApp webhook configured in Meta but n8n still waiting for contact](cases/whatsapp-webhook-configured-in-meta-but-n8n-still-waiting-for-con.md) | The n8n WhatsApp setup wizard requires an actual incoming webhook event containing an active `contacts` and `messages` array tied to your Phone Number ID, which Meta's synthetic... | 🟡 `MEDIUM` | [**Solution**](cases/whatsapp-webhook-configured-in-meta-but-n8n-still-waiting-for-con.md) |
 | **n8n** | [Best way to retry a failed HTTP Request node with exponential backoff?](cases/best-way-to-retry-a-failed-http-request-node-with-exponential-bac.md) | Set the HTTP Request node's **On Error** setting to **Continue Regular Output** so 4xx/5xx responses pass downstream instead of halting execution. Follow it with an **If** node ... | 🟠 `HIGH` | [**Solution**](cases/best-way-to-retry-a-failed-http-request-node-with-exponential-bac.md) |
