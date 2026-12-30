@@ -13,9 +13,9 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 
 ### 📊 Real-Time Operations Telemetry
-- **Total Production Incidents Documented**: `261`
+- **Total Production Incidents Documented**: `262`
 - **Active Incident Resolvers**: Automated Production Radar + Lead SRE Engineer
-- **Breakdown by Platform**: **n8n**: 146 | **Make.com**: 53 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Meta / Webhooks**: 4 | **Baserow**: 4 | **Zapier**: 2
+- **Breakdown by Platform**: **n8n**: 146 | **Make.com**: 54 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Meta / Webhooks**: 4 | **Baserow**: 4 | **Zapier**: 2
 - **Average Diagnosis & Root-Cause Pinpoint**: `< 15 Minutes`
 
 ---
@@ -24,6 +24,7 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 | Ecosystem | Incident Summary | Root Cause Snapshot | Severity | Resolution Guide |
 |:----------|:-----------------|:--------------------|:--------:|:----------------:|
+| **Make.com** | [Invalid URL error in updated Buffer Module](cases/invalid-url-error-in-updated-buffer-module.html) | Make's updated Buffer module runs strict schema validation on the URL field, which throws `BundleValidationError` if the mapped variable resolves to empty or an incomplete strin... | 🔴 `CRITICAL` | [**View Solution →**](cases/invalid-url-error-in-updated-buffer-module.html) |
 | **Make.com** | [WhatsApp Business Cloud Connection Error 400 – Coexistence Mode](cases/whatsapp-business-cloud-connection-error-400-coexistence-mode.html) | The 400 verification error happens because Make’s embedded signup attempts Meta's standard number registration endpoint, which rejects phone numbers running WhatsApp Coexistence... | 🟠 `HIGH` | [**View Solution →**](cases/whatsapp-business-cloud-connection-error-400-coexistence-mode.html) |
 | **Make.com** | [Parsing exported JSON/CSV audit files in Make without burning credits on every row?](cases/parsing-exported-json-csv-audit-files-in-make-without-burning-cre.html) | An Iterator in Make only consumes 1 operation regardless of how many bundles it outputs, and route filters consume 0 operations. Putting a filter (`status Equal to Error`) direc... | 🟠 `HIGH` | [**View Solution →**](cases/parsing-exported-json-csv-audit-files-in-make-without-burning-cre.html) |
 | **Make.com** | [Native webhook queue in Make – how to handle concurrent requests without losing them?](cases/native-webhook-queue-in-make-how-to-handle-concurrent-requests-wi.html) | Make does not provide a native HTTP buffer queue for webhooks. Setting "Maximum runs to start per minute" acts as an immediate edge rate-limiter, which is why any call exceeding... | 🟡 `MEDIUM` | [**View Solution →**](cases/native-webhook-queue-in-make-how-to-handle-concurrent-requests-wi.html) |
