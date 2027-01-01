@@ -13,9 +13,9 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 
 ### 📊 Real-Time Operations Telemetry
-- **Total Production Incidents Documented**: `263`
+- **Total Production Incidents Documented**: `264`
 - **Active Incident Resolvers**: Automated Production Radar + Lead SRE Engineer
-- **Breakdown by Platform**: **n8n**: 147 | **Make.com**: 54 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Meta / Webhooks**: 4 | **Baserow**: 4 | **Zapier**: 2
+- **Breakdown by Platform**: **n8n**: 148 | **Make.com**: 54 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Meta / Webhooks**: 4 | **Baserow**: 4 | **Zapier**: 2
 - **Average Diagnosis & Root-Cause Pinpoint**: `< 15 Minutes`
 
 ---
@@ -24,6 +24,7 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 | Ecosystem | Incident Summary | Root Cause Snapshot | Severity | Resolution Guide |
 |:----------|:-----------------|:--------------------|:--------:|:----------------:|
+| **n8n** | [I went looking for duplicate rows and found missing ones instead](cases/i-went-looking-for-duplicate-rows-and-found-missing-ones-instead.html) | Turning "Minimise API Calls" on forces pure appends to hit Google's atomic append endpoint, but for an "Append or Update" operation, n8n must still execute a read before writing... | 🟡 `MEDIUM` | [**View Solution →**](cases/i-went-looking-for-duplicate-rows-and-found-missing-ones-instead.html) |
 | **n8n** | [Flattering mixed-format google sheet into typed JSON items](cases/flattering-mixed-format-google-sheet-into-typed-json-items.html) | A single Code node operating on the sheet's raw rows (with header extraction disabled in the Google Sheets node) is the standard pattern here, as native nodes expect homogeneous... | 🟡 `MEDIUM` | [**View Solution →**](cases/flattering-mixed-format-google-sheet-into-typed-json-items.html) |
 | **Make.com** | [Invalid URL error in updated Buffer Module](cases/invalid-url-error-in-updated-buffer-module.html) | Make's updated Buffer module runs strict schema validation on the URL field, which throws `BundleValidationError` if the mapped variable resolves to empty or an incomplete strin... | 🔴 `CRITICAL` | [**View Solution →**](cases/invalid-url-error-in-updated-buffer-module.html) |
 | **Make.com** | [WhatsApp Business Cloud Connection Error 400 – Coexistence Mode](cases/whatsapp-business-cloud-connection-error-400-coexistence-mode.html) | The 400 verification error happens because Make’s embedded signup attempts Meta's standard number registration endpoint, which rejects phone numbers running WhatsApp Coexistence... | 🟠 `HIGH` | [**View Solution →**](cases/whatsapp-business-cloud-connection-error-400-coexistence-mode.html) |
