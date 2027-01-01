@@ -19,7 +19,7 @@ slug: "native-webhook-queue-in-make-how-to-handle-concurrent-requests-wi"
 ## Incident Metadata
 - **Platform / Ecosystem**: `Make.com`
 - **Incident Severity**: `MEDIUM`
-- **Resolution Status**: `RADAR TRIAGED & READY FOR RESOLUTION`
+- **Resolution Status**: `VERIFIED & RESOLVED`
 - **Logged Timestamp**: `2026-12-30T14:01:31.834155`
 - **Diagnosis Engine**: Autonomous Production Incident Radar
 
