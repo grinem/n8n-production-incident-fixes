@@ -13,9 +13,9 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 
 ### 📊 Real-Time Operations Telemetry
-- **Total Production Incidents Documented**: `264`
+- **Total Production Incidents Documented**: `266`
 - **Active Incident Resolvers**: Automated Production Radar + Lead SRE Engineer
-- **Breakdown by Platform**: **n8n**: 148 | **Make.com**: 54 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Meta / Webhooks**: 4 | **Baserow**: 4 | **Zapier**: 2
+- **Breakdown by Platform**: **n8n**: 150 | **Make.com**: 54 | **Automation Engine**: 37 | **Activepieces**: 10 | **Bubble.io**: 5 | **Meta / Webhooks**: 4 | **Baserow**: 4 | **Zapier**: 2
 - **Average Diagnosis & Root-Cause Pinpoint**: `< 15 Minutes`
 
 ---
@@ -24,6 +24,8 @@ title: "Production Incident Fixes & Post-Mortem Knowledge Base"
 
 | Ecosystem | Incident Summary | Root Cause Snapshot | Severity | Resolution Guide |
 |:----------|:-----------------|:--------------------|:--------:|:----------------:|
+| **n8n** | [Can the n8n HTTP Request node detect broken links and redirects on WordPress websites?](cases/can-the-n8n-http-request-node-detect-broken-links-and-redirects-o.html) | Yes, but you need to adjust two specific settings inside the HTTP Request node. By default, the node automatically follows redirects and throws an error on non-2xx status codes,... | 🟠 `HIGH` | [**View Solution →**](cases/can-the-n8n-http-request-node-detect-broken-links-and-redirects-o.html) |
+| **n8n** | [MCP 커넥터 OAuth 등록 실패 ("n8n 로그인 서비스에 등록하지 못했습니다")](cases/mcp-oauth-n8n.html) | n8n's login service does not support open Dynamic Client Registration (RFC 7591 / DCR), which is why Claude fails during that initial handshake with the `ofid_*` error code. The... | 🔴 `CRITICAL` | [**View Solution →**](cases/mcp-oauth-n8n.html) |
 | **n8n** | [I went looking for duplicate rows and found missing ones instead](cases/i-went-looking-for-duplicate-rows-and-found-missing-ones-instead.html) | Turning "Minimise API Calls" on forces pure appends to hit Google's atomic append endpoint, but for an "Append or Update" operation, n8n must still execute a read before writing... | 🟡 `MEDIUM` | [**View Solution →**](cases/i-went-looking-for-duplicate-rows-and-found-missing-ones-instead.html) |
 | **n8n** | [Flattering mixed-format google sheet into typed JSON items](cases/flattering-mixed-format-google-sheet-into-typed-json-items.html) | A single Code node operating on the sheet's raw rows (with header extraction disabled in the Google Sheets node) is the standard pattern here, as native nodes expect homogeneous... | 🟡 `MEDIUM` | [**View Solution →**](cases/flattering-mixed-format-google-sheet-into-typed-json-items.html) |
 | **Make.com** | [Invalid URL error in updated Buffer Module](cases/invalid-url-error-in-updated-buffer-module.html) | Make's updated Buffer module runs strict schema validation on the URL field, which throws `BundleValidationError` if the mapped variable resolves to empty or an incomplete strin... | 🔴 `CRITICAL` | [**View Solution →**](cases/invalid-url-error-in-updated-buffer-module.html) |
